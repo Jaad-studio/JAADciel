@@ -1,1067 +1,1536 @@
 <!DOCTYPE html>
-<html lang="fr" class="scroll-smooth">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JAAD Studio | Agence Créative Web, 3D, Intelligence Artificielle & E-Learning</title>
-    <meta name="description" content="Propulsez votre entreprise avec JAAD Studio : Création de sites web ultra-performants, modélisation 3D immersive, chatbots IA sur-mesure et plateformes E-learning. Obtenez un devis immédiat.">
-    
-    <!-- OpenGraph SEO Tags -->
-    <meta property="og:title" content="JAAD Studio | Agence Créative Web, 3D, IA & E-learning">
-    <meta property="og:description" content="Devenez inoubliable avec JAAD. Interfaces WebGL, créations 3D, chatbots intelligents et plateformes d'apprentissage sur-mesure.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jaad.studio">
-    <meta property="og:image" content="https://jaad.studio/og-image.jpg">
-    <meta property="og:site_name" content="JAAD Studio">
-    
-    <!-- Twitter Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="JAAD Studio | Web, 3D, IA & E-learning">
-    <meta name="twitter:description" content="Découvrez nos expériences digitales immersives, l'intégration de la 3D dans le web et notre Intelligence Artificielle suréquipée.">
-    <meta name="twitter:image" content="https://jaad.studio/og-image.jpg">
-    <link rel="canonical" href="https://jaad.studio/">
-    
-    <link rel="icon" href="logo2.png" type="image/png">
-    
-    <!-- Resource Hints (Vitesse) -->
-    <link rel="preload" href="./style.css?v=202604" as="style">
-    <link rel="preload" href="logo2.png" as="image">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAAD Studio — Sites Web &amp; Solutions IA sur-mesure</title>
+  <meta
+    name="description"
+    content="JAAD Studio conçoit des sites web sur-mesure, applications métier et solutions d'Intelligence Artificielle. Livraison rapide en 4 à 18 jours, 100 % propriétaire."
+  />
 
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "ProfessionalService",
-          "name": "JAAD Studio",
-          "description": "Agence Créative spécialisée en création de sites Web, intégration 3D, Intelligence Artificielle et solutions E-learning immersives.",
-          "image": "https://jaad.studio/og-image.jpg",
-          "url": "https://jaad.studio/",
-          "telephone": "+33626789839",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Romans-sur-Isère",
-            "addressCountry": "FR"
+  <!-- OpenGraph -->
+  <meta property="og:title" content="JAAD Studio — Sites Web & Solutions IA sur-mesure" />
+  <meta
+    property="og:description"
+    content="Sites web performants, applications métier et outils IA sur-mesure. Livrés en 4 à 18 jours, 100 % propriétaires."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jaad.studio/" />
+  <meta property="og:image" content="https://jaad.studio/logo2.png" />
+  <meta property="og:site_name" content="JAAD Studio" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="JAAD Studio — Sites Web & Solutions IA" />
+  <meta
+    name="twitter:description"
+    content="Sites web sur-mesure, applications métier et outils IA. Livrés en 4 à 18 jours, 100 % propriétaires."
+  />
+  <meta name="twitter:image" content="https://jaad.studio/logo2.png" />
+  <link rel="canonical" href="https://jaad.studio/" />
+  <link rel="icon" href="logo2.png" type="image/png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./style.css?v=20261129k" />
+
+  <!-- Structured Data (Aligned with real offers & delays) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "name": "JAAD Studio",
+        "description": "Studio créatif spécialisé en création de sites web sur-mesure, applications métier et solutions d'Intelligence Artificielle.",
+        "image": "https://jaad.studio/logo2.png",
+        "url": "https://jaad.studio/",
+        "telephone": "+33626789839",
+        "email": "hello@jaad.studio",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Romans-sur-Isère",
+          "postalCode": "26100",
+          "addressCountry": "FR"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quels sont vos délais réels de livraison ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nos projets sont livrés en 4 à 18 jours selon la complexité : 4 à 6 jours pour un outil IA ou une mini-app interne, 7 à 12 jours pour un site vitrine complet, et jusqu'à 18 jours pour une boutique ou plateforme sur-mesure."
+            }
           },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "315"
+          {
+            "@type": "Question",
+            "name": "Comment l'IA peut-elle concrètement aider mon entreprise ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nous créons des outils pragmatiques : assistant client 24h/24 entraîné sur vos tarifs, rédaction SEO assistée, génération de devis et automatisation administrative, sans crédits cachés."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Suis-je propriétaire de mon site et de mes outils ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, à 100 %. Vous possédez votre code, votre nom de domaine et vos données, sans location bloquée sur 48 mois. Le règlement s'effectue en 2 fois (30 % au lancement, 70 % à la livraison)."
+            }
           }
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [{
-            "@type": "Question",
-            "name": "Pourquoi intégrer la 3D sur mon site internet ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "La 3D offre une expérience immersive qui capte l'attention, augmente le temps passé sur votre site et améliore considérablement vos taux de conversion. C'est un atout SEO majeur pour se démarquer."
-            }
-          }, {
-            "@type": "Question",
-            "name": "Comment l'IA peut-elle optimiser mon entreprise ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Nous développons des chatbots intelligents et automatisons vos processus. Cela permet d'offrir un support client 24/7 et d'accélérer votre croissance."
-            }
-          }, {
-            "@type": "Question",
-            "name": "Quels sont les délais pour un projet web sur-mesure ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Un site premium avec intégration 3D et SEO prend généralement entre 4 à 8 semaines, selon la complexité et les fonctionnalités requises."
-            }
-          }]
-        }
-      ]
-    }
-    </script>
-    
-    <!-- Script Tailwind (Rendu complet immédiat) -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Ton fichier CSS personnalisé -->
-    <link href="./style.css?v=202604" rel="stylesheet">
-    
-    <script src="https://unpkg.com/lucide@latest" defer></script>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;700;900&display=swap" rel="stylesheet">
-
-    <style>
-        /* Animation de flottaison douce et luxueuse pour la vidéo */
-        @keyframes floatRobot {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-30px); }
-        }
-        .animate-float-robot {
-            animation: floatRobot 6s ease-in-out infinite;
-        }
-    </style>
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body class="relative">
+<body>
+  <div id="scroll-progress"></div>
 
-    <!-- FOND ANIMÉ GLOBALE -->
-    <div class="bg-blobs">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-    </div>
+  <!-- NAVIGATION -->
+  <div class="nav-wrap">
+    <nav id="navbar" class="navbar" aria-label="Navigation principale">
+      <a href="#top" class="brand">JAAD<span class="brand-dot">.</span></a>
 
-    <div id="scroll-progress"></div>
+      <div class="nav-links">
+        <a href="#services" class="nav-link" data-i18n="nav-expertise">Expertise</a>
+        <a href="#process" class="nav-link" data-i18n="nav-method">Méthode</a>
+        <a href="#faq" class="nav-link" data-i18n="nav-faq">FAQ</a>
+        <a href="#contact" class="nav-link" data-i18n="nav-contact">Contact</a>
+      </div>
 
-    <div id="preloader">
-        <div class="loader-content text-center">
-            <div class="loader-logo-base">JAAD.<div class="loader-logo-fill" id="loader-fill">JAAD.</div></div>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Langue">
+          <button type="button" class="lang-btn active" id="lang-fr" onclick="switchLanguage('fr')">FR</button>
+          <button type="button" class="lang-btn" id="lang-en" onclick="switchLanguage('en')">EN</button>
         </div>
-    </div>
 
-    <div id="service-modal" onclick="closeServiceModal(event)">
-        <div class="modal-content shadow-2xl" onclick="event.stopPropagation()">
-            <button onclick="toggleServiceModal()" class="absolute top-10 right-10 p-3 hover:bg-slate-50 rounded-full transition-all text-slate-300 hover:text-slate-900 border border-slate-100 hover:border-slate-200"><i data-lucide="x"></i></button>
-            <div id="modal-body-content"></div>
-        </div>
-    </div>
-
-
-
-    <div id="mobile-menu-overlay">
-        <a href="#services" class="text-4xl font-black text-slate-900 anchor-link" onclick="toggleMenu()" data-i18n="nav-expertise">Expertise</a>
-        <a href="#process" class="text-4xl font-black text-slate-900 anchor-link" onclick="toggleMenu()" data-i18n="nav-methode">Méthode</a>
-        <a href="#portfolio" class="text-4xl font-black text-slate-900 anchor-link" onclick="toggleMenu()" data-i18n="nav-realisations">Étude de cas</a>
-        <a href="#contact" class="text-4xl font-black text-blue-600 anchor-link" onclick="toggleMenu()" data-i18n="nav-contact-btn">Contact</a>
-        <button class="mt-12 text-slate-400 font-bold uppercase text-xs" onclick="toggleMenu()" data-i18n="nav-close">Fermer</button>
-    </div>
-
-    <nav class="fixed top-0 w-full z-[1000] flex justify-center pt-8 px-4">
-        <div id="navbar" class="glass-nav px-8 md:px-10 py-5 rounded-full flex items-center max-w-6xl w-full justify-between shadow-sm">
-            <a href="#top" class="text-2xl font-black text-blue-600 tracking-tighter anchor-link">JAAD<span class="text-slate-900">.</span></a>
-            <div class="hidden md:flex items-center gap-10 text-[10px] font-extrabold uppercase tracking-widest text-slate-500">
-                <a href="#services" class="hover:text-blue-600 anchor-link" data-i18n="nav-expertise">Expertise</a>
-                <a href="#process" class="hover:text-blue-600 anchor-link" data-i18n="nav-methode">Méthode</a>
-                <a href="#portfolio" class="hover:text-blue-600 anchor-link" data-i18n="nav-realisations">Étude de cas</a>
-                <a href="#contact" class="bg-[#0f172a] text-white px-8 py-3 rounded-full hover:bg-blue-600 hover:scale-105 transition-all anchor-link" data-i18n="nav-contact-btn">Contact</a>
-            </div>
-            <div class="flex items-center gap-3">
-                <div class="flex bg-slate-100/50 p-1 rounded-full">
-                    <button class="px-4 py-1.5 rounded-full text-[9px] font-black hover:bg-white transition-all" onclick="switchLanguage('fr')">FR</button>
-                    <button class="px-4 py-1.5 rounded-full text-[9px] font-black hover:bg-white transition-all" onclick="switchLanguage('en')">EN</button>
-                    <button class="px-4 py-1.5 rounded-full text-[9px] font-black hover:bg-white transition-all" onclick="switchLanguage('ar')">AR</button>
-                </div>
-                <button class="md:hidden p-2 text-slate-900" onclick="toggleMenu()"><i data-lucide="menu"></i></button>
-            </div>
-        </div>
-    </nav>
-
-    <div id="floating-chat-dock" class="fixed bottom-8 right-8 z-[1500] flex flex-col items-end gap-4 transition-all duration-300">
-        <div class="flex items-center gap-3">
-            <div id="ai-tooltip" class="relative animate-bounce cursor-pointer origin-right transition-all duration-300" onclick="toggleAiChat()">
-                <div class="bg-white/95 backdrop-blur-md text-slate-800 text-[10px] sm:text-[11px] uppercase tracking-wider font-black px-4 py-3 rounded-2xl shadow-2xl border border-slate-100 flex items-center gap-2">
-                    <span data-i18n="chat-tooltip">Posez vos questions !</span>
-                    <span class="relative flex h-2 w-2">
-                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-500 opacity-75"></span>
-                      <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
-                    </span>
-                </div>
-                <div class="absolute right-[-4px] top-1/2 -translate-y-1/2 w-3 h-3 bg-white/95 rotate-45 border-t border-r border-slate-100 rounded-tr-[2px]"></div>
-            </div>
-            <button id="ai-chat-trigger" onclick="toggleAiChat()" aria-label="Ouvrir l'assistant JAAD Studio" title="Discuter avec JAAD Studio" class="w-14 h-14 shrink-0 rounded-full bg-slate-900 hover:bg-blue-600 text-white flex items-center justify-center shadow-xl hover:scale-110 transition-all">
-                <i data-lucide="message-square-text" class="w-6 h-6"></i>
-            </button>
-        </div>
-        <a href="https://wa.me/33626789839" target="_blank" aria-label="Contacter sur WhatsApp" title="WhatsApp JAAD Studio" class="w-14 h-14 shrink-0 rounded-full bg-[#25d366] text-white flex items-center justify-center shadow-xl hover:scale-110 transition-transform">
-            <i data-lucide="message-circle"></i>
+        <a
+          href="https://devis.jaad.studio"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-cta"
+        >
+          <span data-i18n="nav-quote">Devis</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
         </a>
+
+        <button type="button" class="menu-toggle" onclick="toggleMobileMenu()" aria-label="Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <button type="button" class="mobile-menu-close" onclick="toggleMobileMenu()" aria-label="Fermer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <a href="#services" onclick="toggleMobileMenu()" data-i18n="nav-expertise">Expertise</a>
+    <a href="#process" onclick="toggleMobileMenu()" data-i18n="nav-method">Méthode</a>
+    <a href="#faq" onclick="toggleMobileMenu()" data-i18n="nav-faq">FAQ</a>
+    <a href="#contact" onclick="toggleMobileMenu()" data-i18n="nav-contact">Contact</a>
+    <a
+      href="https://devis.jaad.studio"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-dark"
+      style="margin-top: 0.75rem;"
+      data-i18n="hero-cta-quote"
+    >
+      Estimer mon projet
+    </a>
+  </div>
+
+  <!-- HERO · CIEL VIVANT -->
+  <header id="top" class="hero">
+    <h1 class="sr-only" data-i18n="hero-sr-title">
+      JAAD Studio — Création de sites web sur-mesure, applications métier et solutions d'Intelligence Artificielle
+    </h1>
+    <div class="hero-grain" aria-hidden="true"></div>
+
+    <!-- Nuages d'arrière-plan (derrière JAAD) -->
+    <div id="clouds-back" class="hero-clouds hero-clouds--back" aria-hidden="true">
+      <div class="sky-cloud sc-1"></div>
+      <div class="sky-cloud sc-2"></div>
+      <div class="sky-cloud sc-3"></div>
     </div>
 
-    <header id="top" class="relative h-[100dvh] w-full flex items-center justify-center overflow-hidden">
-        <h1 class="sr-only">JAAD Studio - Agence Créative d'exception experte en développement Web 3D immersif et solutions structurées d'Intelligence Artificielle</h1>
-        <div class="absolute inset-0 z-0 pointer-events-none" style="background: linear-gradient(180deg, var(--primary) 0%, var(--sky-blue) 60%, transparent 100%);">
-            <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_120%,rgba(255,255,255,0.85),transparent_75%)] z-10"></div>
-            
-            <!-- NUAGES ANIMÉS -->
-            <div class="clouds-container">
-                <div class="cloud cloud-1"></div>
-                <div class="cloud cloud-2"></div>
-                <div class="cloud cloud-3"></div>
-                <div class="cloud cloud-4"></div>
-            </div>
+    <div id="hero-wordmark" class="hero-wordmark-bg" aria-hidden="true">JAAD</div>
 
-            <!-- ARRIÈRE-PLAN : Texte JAAD Géant (Couche 18) -->
-            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[55%] w-full flex items-center justify-center z-[18] pointer-events-none">
-                <span class="text-[35vw] md:text-[22vw] font-black text-white/90 tracking-tighter leading-none select-none drop-shadow-2xl">JAAD</span>
-
-            </div>
-        </div>
-        
-        <!-- BOUTONS INTERACTIFS (Couche 30) -->
-        <div class="relative z-30 text-center px-6 mt-[35dvh] pointer-events-none">
-            <div class="flex flex-col md:flex-row gap-5 justify-center reveal-up active pointer-events-auto">
-                <a href="#contact" class="btn-premium btn-primary anchor-link"><span data-i18n="hero-btn">Parlons-en.</span> <i data-lucide="zap" class="w-4 h-4 fill-current"></i></a>
-                <a href="#portfolio" class="btn-premium btn-secondary anchor-link"><span data-i18n="hero-btn-secondary">Nos créations.</span></a>
-            </div>
-            
-            <div class="mt-8 flex justify-center reveal-up active pointer-events-auto">
-                <div class="relative inline-block">
-                    <!-- Badge "Nouveau" + Flèche -->
-                    <div class="absolute -top-10 -right-6 sm:-right-10 flex flex-col items-center drop-shadow-md animate-[bounce_2s_infinite]">
-                        <span class="bg-gradient-to-r from-blue-600 to-sky-400 text-white text-[9px] sm:text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full rotate-12 shadow-blue-500/40 shadow-xl" data-i18n="hero-badge-new">Nouveau</span>
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-blue-500 translate-y-[-2px] -translate-x-2 -rotate-12">
-                            <path d="M17 5c-3 3-7 7-9 13" />
-                            <path d="M13 17l-5 1-1-5" />
-                        </svg>
-                    </div>
-
-                    <a href="https://devis.jaad.studio" target="_blank" class="inline-flex items-center justify-center gap-3 px-6 py-3 bg-white/60 hover:bg-white backdrop-blur-md border border-slate-200/50 text-slate-800 rounded-full font-black uppercase text-[10px] sm:text-[11px] tracking-widest transition-all hover:scale-105 hover:border-blue-300 shadow-xl group">
-                        <span data-i18n="hero-btn-quote">Générer un devis</span>
-                        <i data-lucide="calculator" class="w-4 h-4 text-blue-600 group-hover:rotate-12 transition-transform"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Masque de transition en dégradé pour adoucir la coupure -->
-        <div class="absolute bottom-0 left-0 w-full h-48 bg-gradient-to-t from-[#f9f9fb] to-transparent z-40 pointer-events-none"></div>
-    </header>
-
-    <main>
-    <section id="services" class="py-40 px-4 md:px-6 relative overflow-hidden bg-[#f4f7fc]">
-        <!-- Holographic Background Mesh (Optimisé pour la fluidité) -->
-        <div class="absolute top-[-10%] left-[-10%] w-[800px] h-[800px] bg-blue-400/10 rounded-full blur-[100px] pointer-events-none transform-gpu"></div>
-        <div class="absolute bottom-[-10%] right-[-10%] w-[800px] h-[800px] bg-sky-300/10 rounded-full blur-[100px] pointer-events-none transform-gpu"></div>
-        
-        <div class="marquee-wrapper mb-32 hidden md:block opacity-[0.03]">
-            <div class="marquee-content text-6xl md:text-9xl font-black uppercase tracking-tighter text-blue-600">
-                <span data-i18n="exp-title-marquee">Sites Web. Applications. Graphisme 3D. IA.</span>
-                <span data-i18n="exp-title-marquee">Sites Web. Applications. Graphisme 3D. IA.</span>
-            </div>
-        </div>
-        
-        <div class="max-w-7xl mx-auto relative z-20">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8">
-                <!-- 01. Sites Web (7 cols) -->
-                <article class="md:col-span-7 group relative bg-white/60 hover:bg-white/90 backdrop-blur-xl border border-white/80 rounded-[3rem] p-10 md:p-14 overflow-hidden transition-all duration-700 shadow-xl shadow-blue-900/5 hover:shadow-2xl hover:shadow-blue-500/15 cursor-pointer reveal-up" onclick="openServiceDetail('web')">
-                    <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-transparent to-blue-500/0 group-hover:from-blue-500/5 group-hover:to-blue-400/10 transition-all duration-700"></div>
-                    <div class="relative z-10 flex flex-col h-full justify-between">
-                        <div>
-                            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-100 text-slate-800 text-[10px] font-black uppercase tracking-widest mb-8 shadow-sm group-hover:bg-blue-600 group-hover:text-white transition-colors duration-500">01. Web</span>
-                            <h3 class="text-4xl md:text-5xl font-black mb-6 text-slate-900 tracking-tight">Développement Web</h3>
-                            <p class="text-slate-500 text-lg md:text-xl font-medium leading-relaxed max-w-xl">Création de sites vitrines et e-commerce ultra-performants, immersifs et optimisés pour la conversion client.</p>
-                        </div>
-                        <div class="mt-12 flex items-center justify-between">
-                            <div class="w-14 h-14 rounded-2xl bg-white border border-slate-100 flex items-center justify-center group-hover:scale-110 transition-transform duration-500 shadow-sm text-slate-400 group-hover:text-blue-600">
-                                <i data-lucide="layout" class="w-6 h-6"></i>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 02. App (5 cols) -->
-                <article class="md:col-span-5 group relative bg-white/60 hover:bg-white/90 backdrop-blur-xl border border-white/80 rounded-[3rem] p-10 md:p-14 overflow-hidden transition-all duration-700 shadow-xl shadow-blue-900/5 hover:shadow-2xl hover:shadow-blue-500/15 cursor-pointer reveal-up" style="transition-delay: 0.1s;" onclick="openServiceDetail('web')">
-                    <div class="absolute inset-0 bg-gradient-to-br from-indigo-500/0 via-transparent to-indigo-500/0 group-hover:from-indigo-500/5 group-hover:to-indigo-400/10 transition-all duration-700"></div>
-                    <div class="relative z-10 flex flex-col h-full justify-between">
-                        <div>
-                            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-100 text-slate-800 text-[10px] font-black uppercase tracking-widest mb-8 shadow-sm group-hover:bg-indigo-600 group-hover:text-white transition-colors duration-500">02. App</span>
-                            <h3 class="text-3xl md:text-4xl font-black mb-6 text-slate-900 tracking-tight">Applications</h3>
-                            <p class="text-slate-500 text-lg font-medium leading-relaxed">Web-apps fonctionnelles, intuitives et solutions logicielles métiers sur mesure.</p>
-                        </div>
-                        <div class="mt-12 flex justify-end">
-                            <div class="w-14 h-14 rounded-2xl bg-white border border-slate-100 flex items-center justify-center group-hover:scale-110 transition-transform duration-500 shadow-sm text-slate-400 group-hover:text-indigo-600">
-                                <i data-lucide="smartphone" class="w-6 h-6"></i>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 03. IA (5 cols) -->
-                <article class="md:col-span-5 group relative bg-slate-900 hover:bg-slate-800 rounded-[3rem] p-10 md:p-14 overflow-hidden transition-all duration-700 shadow-xl shadow-slate-900/20 hover:shadow-2xl hover:shadow-blue-500/20 cursor-pointer reveal-up" style="transition-delay: 0.2s;" onclick="openServiceDetail('web')">
-                    <!-- Subtle glass line -->
-                    <div class="absolute inset-0 border border-white/10 rounded-[3rem] pointer-events-none"></div>
-                    <div class="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 blur-[60px] rounded-full group-hover:bg-blue-500/20 transition-all duration-700"></div>
-                    <div class="relative z-10 flex flex-col h-full justify-between">
-                        <div>
-                            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800 border border-slate-700 text-blue-300 text-[10px] font-black uppercase tracking-widest mb-8">03. Intelligence</span>
-                            <h3 class="text-3xl md:text-4xl font-black mb-6 text-white tracking-tight">Outils IA</h3>
-                            <p class="text-slate-400 text-lg font-medium leading-relaxed">Agents intelligents invisibles qui transforment vos visiteurs en clients sans aucun effort.</p>
-                        </div>
-                        <div class="mt-12">
-                            <div class="w-14 h-14 rounded-2xl bg-slate-800 border border-slate-700 flex items-center justify-center group-hover:scale-110 group-hover:bg-blue-600 group-hover:border-blue-500 transition-all duration-500 shadow-sm text-blue-400 group-hover:text-white">
-                                <i data-lucide="bot" class="w-6 h-6"></i>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 04. 3D (7 cols) -->
-                <article class="md:col-span-7 group relative bg-white/60 hover:bg-white/90 backdrop-blur-xl border border-white/80 rounded-[3rem] p-10 md:p-14 overflow-hidden transition-all duration-700 shadow-xl shadow-sky-900/5 hover:shadow-2xl hover:shadow-sky-500/15 cursor-pointer reveal-up" style="transition-delay: 0.3s;" onclick="openServiceDetail('web')">
-                    <div class="absolute inset-0 bg-gradient-to-br from-sky-500/0 via-transparent to-sky-500/0 group-hover:from-sky-500/5 group-hover:to-sky-400/10 transition-all duration-700"></div>
-                    <div class="relative z-10 flex flex-col h-full justify-between">
-                        <div>
-                            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-100 text-slate-800 text-[10px] font-black uppercase tracking-widest mb-8 shadow-sm group-hover:bg-sky-500 group-hover:text-white transition-colors duration-500">04. Création</span>
-                            <h3 class="text-4xl md:text-5xl font-black mb-6 text-slate-900 tracking-tight">Graphismes 3D</h3>
-                            <p class="text-slate-500 text-lg md:text-xl font-medium leading-relaxed max-w-xl">Intégration d'expériences WebGL 3D futuristes qui propulsent votre marque dans une autre dimension.</p>
-                        </div>
-                        <div class="mt-12 flex items-center justify-between">
-                            <div class="w-14 h-14 rounded-2xl bg-white border border-slate-100 flex items-center justify-center group-hover:scale-110 transition-transform duration-500 shadow-sm text-slate-400 group-hover:text-sky-500">
-                                <i data-lucide="box" class="w-6 h-6"></i>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section id="process" class="py-32 px-4 md:px-6 relative overflow-hidden bg-gradient-to-b from-transparent via-[#f8fafc] to-transparent">
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_left,rgba(56,189,248,0.05),transparent_50%)] pointer-events-none"></div>
-        <div class="max-w-7xl mx-auto relative z-10">
-            <div class="text-center mb-24 reveal-up">
-                <span class="tag bg-white shadow-sm border border-slate-100" data-i18n="nav-methode">Notre Méthode</span>
-                <h2 class="text-4xl md:text-7xl font-black text-slate-900 tracking-tighter mt-6" data-i18n="process-title">Processus.</h2>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
-                <!-- Connect line hidden on mobile -->
-                <div class="hidden lg:block absolute top-[60px] left-[10%] right-[10%] h-[2px] bg-slate-200/40 z-0 overflow-hidden rounded-full">
-                    <div class="h-full w-1/4 bg-gradient-to-r from-transparent via-blue-400 to-transparent blur-[1px] opacity-80 animate-fluid-line"></div>
-                </div>
-
-                <!-- Phase 1 -->
-                <div class="group relative bg-white/50 hover:bg-white/80 backdrop-blur-3xl border border-white/80 hover:border-blue-200 rounded-[35px] p-8 md:p-10 transition-all duration-500 shadow-[0_10px_30px_rgba(0,0,0,0.02)] hover:shadow-2xl hover:shadow-blue-500/10 overflow-hidden reveal-up">
-                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-500 to-sky-400 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                    <div class="relative w-16 h-16 rounded-2xl bg-blue-50 flex items-center justify-center mb-8 mx-auto xl:mx-0 group-hover:scale-110 transition-transform duration-500 shadow-inner z-10">
-                        <i data-lucide="target" class="w-8 h-8 text-blue-600"></i>
-                    </div>
-                    <div class="text-center xl:text-left relative z-10">
-                        <span class="inline-block px-3 py-1 bg-blue-600 text-white rounded-full text-[10px] font-black uppercase tracking-widest mb-4" data-i18n="phase-1">Phase 01</span>
-                        <h4 class="text-2xl md:text-3xl font-black text-slate-900 mb-3 group-hover:text-blue-600 transition-colors" data-i18n="method-1-title">Stratégie</h4>
-                        <p class="text-slate-500 font-medium leading-relaxed text-sm md:text-base" data-i18n="method-1-desc">Analyse de vos besoins et objectifs.</p>
-                    </div>
-                    <span class="absolute -bottom-4 -right-2 text-8xl font-black text-transparent pointer-events-none transition-transform duration-700 group-hover:-translate-y-4" style="-webkit-text-stroke: 2px rgba(37,99,235,0.05);">01</span>
-                </div>
-
-                <!-- Phase 2 -->
-                <div class="group relative bg-white/50 hover:bg-white/80 backdrop-blur-3xl border border-white/80 hover:border-sky-200 rounded-[35px] p-8 md:p-10 transition-all duration-500 shadow-[0_10px_30px_rgba(0,0,0,0.02)] hover:shadow-2xl hover:shadow-sky-500/10 overflow-hidden reveal-up" style="transition-delay: 0.1s;">
-                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-sky-400 to-blue-300 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                    <div class="relative w-16 h-16 rounded-2xl bg-sky-50 flex items-center justify-center mb-8 mx-auto xl:mx-0 group-hover:scale-110 transition-transform duration-500 shadow-inner z-10">
-                        <i data-lucide="pen-tool" class="w-8 h-8 text-sky-500"></i>
-                    </div>
-                    <div class="text-center xl:text-left relative z-10">
-                        <span class="inline-block px-3 py-1 bg-sky-500 text-white rounded-full text-[10px] font-black uppercase tracking-widest mb-4" data-i18n="phase-2">Phase 02</span>
-                        <h4 class="text-2xl md:text-3xl font-black text-slate-900 mb-3 group-hover:text-sky-500 transition-colors" data-i18n="method-2-title">Design</h4>
-                        <p class="text-slate-500 font-medium leading-relaxed text-sm md:text-base" data-i18n="method-2-desc">Conception visuelle et graphismes.</p>
-                    </div>
-                    <span class="absolute -bottom-4 -right-2 text-8xl font-black text-transparent pointer-events-none transition-transform duration-700 group-hover:-translate-y-4" style="-webkit-text-stroke: 2px rgba(14,165,233,0.05);">02</span>
-                </div>
-
-                <!-- Phase 3 -->
-                <div class="group relative bg-white/50 hover:bg-white/80 backdrop-blur-3xl border border-white/80 hover:border-indigo-200 rounded-[35px] p-8 md:p-10 transition-all duration-500 shadow-[0_10px_30px_rgba(0,0,0,0.02)] hover:shadow-2xl hover:shadow-indigo-500/10 overflow-hidden reveal-up" style="transition-delay: 0.2s;">
-                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-indigo-500 to-purple-400 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                    <div class="relative w-16 h-16 rounded-2xl bg-indigo-50 flex items-center justify-center mb-8 mx-auto xl:mx-0 group-hover:scale-110 transition-transform duration-500 shadow-inner z-10">
-                        <i data-lucide="rocket" class="w-8 h-8 text-indigo-500"></i>
-                    </div>
-                    <div class="text-center xl:text-left relative z-10">
-                        <span class="inline-block px-3 py-1 bg-indigo-500 text-white rounded-full text-[10px] font-black uppercase tracking-widest mb-4" data-i18n="phase-3">Phase 03</span>
-                        <h4 class="text-2xl md:text-3xl font-black text-slate-900 mb-3 group-hover:text-indigo-500 transition-colors" data-i18n="method-3-title">Publication</h4>
-                        <p class="text-slate-500 font-medium leading-relaxed text-sm md:text-base" data-i18n="method-3-desc">Mise en ligne et SEO technique.</p>
-                    </div>
-                    <span class="absolute -bottom-4 -right-2 text-8xl font-black text-transparent pointer-events-none transition-transform duration-700 group-hover:-translate-y-4" style="-webkit-text-stroke: 2px rgba(99,102,241,0.05);">03</span>
-                </div>
-
-                <!-- Phase 4 -->
-                <div class="group relative bg-slate-900/90 hover:bg-slate-800 backdrop-blur-3xl border border-slate-700/50 hover:border-slate-600 rounded-[35px] p-8 md:p-10 transition-all duration-500 shadow-2xl overflow-hidden reveal-up" style="transition-delay: 0.3s;">
-                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-slate-500 to-slate-300 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                    <div class="relative w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center mb-8 mx-auto xl:mx-0 group-hover:scale-110 transition-transform duration-500 shadow-inner z-10">
-                        <i data-lucide="shield-check" class="w-8 h-8 text-white"></i>
-                    </div>
-                    <div class="text-center xl:text-left relative z-10">
-                        <span class="inline-block px-3 py-1 bg-white/20 text-white rounded-full text-[10px] font-black uppercase tracking-widest mb-4" data-i18n="phase-4">Phase 04</span>
-                        <h4 class="text-2xl md:text-3xl font-black text-white mb-3 group-hover:text-slate-300 transition-colors" data-i18n="method-4-title">Maintenance</h4>
-                        <p class="text-slate-400 font-medium leading-relaxed text-sm md:text-base" data-i18n="method-4-desc">Support continu et évolutions.</p>
-                    </div>
-                    <span class="absolute -bottom-4 -right-2 text-8xl font-black text-transparent pointer-events-none transition-transform duration-700 group-hover:-translate-y-4" style="-webkit-text-stroke: 2px rgba(255,255,255,0.05);">04</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="portfolio" class="py-32 px-4 md:px-6 relative overflow-hidden bg-white">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-16 reveal-up">
-                <span class="tag" data-i18n="showcase-tag">Étude de cas</span>
-                <h2 class="text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 tracking-tighter mt-4" data-i18n="portfolio-title">Nos Réalisations.</h2>
-                <p class="text-slate-500 mt-6 max-w-2xl mx-auto text-lg font-medium" data-i18n="portfolio-desc">Découvrez nos derniers projets : de la conception 3D aux plateformes web immersives.</p>
-            </div>
-
-            <div class="md:mx-auto max-w-5xl relative rounded-[40px] overflow-hidden group bg-white border border-slate-100 shadow-[0_20px_60px_rgba(0,0,0,0.03)] hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-700 reveal-up">
-                <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(37,99,235,0.05),transparent_50%)] pointer-events-none"></div>
-
-                <div class="relative p-10 md:p-14 flex flex-col md:flex-row items-center justify-between gap-10">
-                    <div class="flex flex-col sm:flex-row items-center sm:items-start gap-8 text-center sm:text-left">
-                        <div class="shrink-0 w-24 h-24 md:w-28 md:h-28 bg-slate-50 border border-slate-100 rounded-3xl flex items-center justify-center relative shadow-inner group-hover:-translate-y-2 group-hover:rotate-6 transition-all duration-500">
-                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-slate-800 transition-transform group-hover:scale-110 duration-500">
-                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                            </svg>
-                        </div>
-                        <div>
-                            <span class="inline-block px-4 py-1.5 rounded-full bg-slate-50 text-slate-600 text-[10px] font-black uppercase tracking-widest mb-4 border border-slate-100">Galerie</span>
-                            <h3 class="text-4xl md:text-5xl font-black text-slate-900 tracking-tighter mb-4">Voir nos réalisations</h3>
-                            <p class="text-slate-500 font-medium text-lg leading-relaxed max-w-md">Découvrez en avant-première nos projets web et modélisations sur Instagram.</p>
-                        </div>
-                    </div>
-                    
-                    <a href="https://instagram.com/jaad_studio" target="_blank" rel="noopener noreferrer" class="shrink-0 group/btn relative inline-flex items-center justify-center gap-3 px-8 py-5 bg-slate-900 text-white rounded-full font-bold text-sm tracking-widest uppercase transition-all duration-500 hover:bg-blue-600 hover:scale-105 hover:shadow-xl hover:shadow-blue-500/30 overflow-hidden">
-                        <span class="relative z-10 transition-colors">@jaad_studio</span>
-                        <i data-lucide="arrow-right" class="w-4 h-4 relative z-10 group-hover/btn:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-            </div>
-            
-            <div class="text-center mt-12 reveal-up">
-                <a href="#contact" class="btn-premium btn-primary inline-flex hover:scale-105 transition-transform"><span data-i18n="portfolio-btn">Discuter de votre projet</span> <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i></a>
-            </div>
-        </div>
-    </section>
-
-    <section id="faq" class="py-32 px-6 relative">
-        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-blue-50/40 to-transparent pointer-events-none -z-10"></div>
-        <div class="max-w-3xl mx-auto relative z-20">
-            <div class="text-center mb-16 reveal-up">
-                <span class="tag" data-i18n="faq-tag">06. FAQ</span>
-                <h2 class="text-4xl md:text-5xl font-black text-slate-900 tracking-tighter" data-i18n="faq-title">Questions Fréquentes.</h2>
-            </div>
-            <div class="space-y-5 reveal-up">
-                <div class="faq-item faq-card p-6 md:p-8 cursor-pointer group" onclick="toggleFaq(this)">
-                    <div class="flex justify-between items-center gap-6">
-                        <h3 class="text-xl md:text-2xl font-black text-slate-800 group-hover:text-blue-600 transition-colors" data-i18n="faq-q1">Pourquoi intégrer la 3D sur mon site internet ?</h3>
-                        <div class="faq-icon shrink-0 border border-transparent group-hover:border-blue-500/20"><i data-lucide="plus"></i></div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">
-                            <p class="text-slate-500 font-medium leading-relaxed pt-6 mt-4 border-t border-slate-100/50 text-lg" data-i18n="faq-a1">La 3D offre une expérience immersive qui capte l'attention, augmente le temps passé sur votre site et améliore considérablement vos taux de conversion. C'est un atout SEO majeur pour se démarquer.</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="faq-item faq-card p-6 md:p-8 cursor-pointer group" onclick="toggleFaq(this)" style="transition-delay: 0.1s">
-                    <div class="flex justify-between items-center gap-6">
-                        <h3 class="text-xl md:text-2xl font-black text-slate-800 group-hover:text-blue-600 transition-colors" data-i18n="faq-q2">Comment l'IA peut-elle optimiser mon entreprise ?</h3>
-                        <div class="faq-icon shrink-0 border border-transparent group-hover:border-blue-500/20"><i data-lucide="plus"></i></div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">
-                            <p class="text-slate-500 font-medium leading-relaxed pt-6 mt-4 border-t border-slate-100/50 text-lg" data-i18n="faq-a2">Nous développons des chatbots intelligents et automatisons vos processus. Cela permet d'offrir un support client 24/7 et d'accélérer votre croissance.</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="faq-item faq-card p-6 md:p-8 cursor-pointer group" onclick="toggleFaq(this)" style="transition-delay: 0.2s">
-                    <div class="flex justify-between items-center gap-6">
-                        <h3 class="text-xl md:text-2xl font-black text-slate-800 group-hover:text-blue-600 transition-colors" data-i18n="faq-q3">Quels sont les délais pour un projet web sur-mesure ?</h3>
-                        <div class="faq-icon shrink-0 border border-transparent group-hover:border-blue-500/20"><i data-lucide="plus"></i></div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">
-                            <p class="text-slate-500 font-medium leading-relaxed pt-6 mt-4 border-t border-slate-100/50 text-lg" data-i18n="faq-a3">Un site premium avec intégration 3D et SEO prend généralement entre 4 à 8 semaines, selon la complexité et les fonctionnalités requises.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FORMULAIRE PREMIUM -->
-    <section id="contact" class="py-48 px-6 bg-[#0f172a] relative overflow-hidden z-10">
-        <!-- Orbes de fond pour le formulaire -->
-        <div class="absolute top-1/4 right-0 w-[500px] h-[500px] bg-blue-600/20 blur-[120px] rounded-full pointer-events-none"></div>
-        <div class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-indigo-600/10 blur-[120px] rounded-full pointer-events-none"></div>
-
-        <div class="max-w-3xl mx-auto relative z-20">
-            <div class="bg-white/[0.03] p-10 md:p-16 rounded-[48px] border border-white/10 relative overflow-hidden backdrop-blur-2xl shadow-2xl min-h-[500px] flex flex-col justify-center">
-                
-                <div id="form-success" class="hidden text-center py-10 reveal-up">
-                    <div class="w-24 h-24 bg-gradient-to-br from-blue-500 to-sky-400 rounded-full flex items-center justify-center mx-auto mb-8 shadow-lg shadow-blue-500/30"><i data-lucide="check" class="text-white w-12 h-12"></i></div>
-                    <h3 class="text-4xl font-black text-white mb-4" data-i18n="form-success-title">Message envoyé !</h3>
-                    <p class="text-slate-400 text-lg" data-i18n="form-success-desc">L'équipe JAAD Studio vous répondra très rapidement.</p>
-                    <button type="button" onclick="resetForm()" class="mt-10 btn-premium bg-white text-slate-900 shadow-xl hover:scale-105" data-i18n="form-btn-back">Retour au site</button>
-                </div>
-
-                <div id="form-wrapper">
-                    <div class="w-full h-2 bg-white/10 rounded-full mb-12 overflow-hidden shadow-inner">
-                        <div id="form-progress-fill" class="h-full bg-gradient-to-r from-blue-600 to-sky-400 rounded-full transition-all duration-500 relative" style="width: 16.66%;">
-                            <div class="absolute inset-0 bg-white/20 animate-pulse"></div>
-                        </div>
-                    </div>
-                    
-                    <form id="quest-form" class="space-y-8 relative min-h-[160px]" action="https://formspree.io/f/xjgeayjr" method="POST">
-                        <div id="form-steps-container">
-                            <div class="form-step active" id="step-1">
-                                <label class="flex items-center gap-3 text-2xl font-black mb-6 text-white">
-                                    <div class="p-2.5 bg-blue-500/20 rounded-xl text-blue-400"><i data-lucide="user" class="w-6 h-6"></i></div>
-                                    <span data-i18n="form-name">Votre nom ?</span>
-                                </label>
-                                <input type="text" name="name" id="q-name" required placeholder="Nom complet" data-i18n="form-ph-name" class="form-input-modern">
-                            </div>
-                            
-                            <div class="form-step" id="step-2">
-                                <label class="flex items-center gap-3 text-2xl font-black mb-6 text-white">
-                                    <div class="p-2.5 bg-blue-500/20 rounded-xl text-blue-400"><i data-lucide="mail" class="w-6 h-6"></i></div>
-                                    <span data-i18n="form-email">Votre email ?</span>
-                                </label>
-                                <input type="email" name="email" id="q-email" required placeholder="votre@email.com" data-i18n="form-ph-email" class="form-input-modern">
-                            </div>
-                            
-                            <div class="form-step" id="step-3">
-                                <label class="flex items-center gap-3 text-2xl font-black mb-6 text-white">
-                                    <div class="p-2.5 bg-blue-500/20 rounded-xl text-blue-400"><i data-lucide="phone" class="w-6 h-6"></i></div>
-                                    <span data-i18n="form-phone">Votre numéro ?</span>
-                                </label>
-                                <input type="tel" name="phone" id="q-phone" required placeholder="06 00..." data-i18n="form-ph-phone" class="form-input-modern">
-                            </div>
-                            
-                            <div class="form-step" id="step-4">
-                                <label class="flex items-center gap-3 text-2xl font-black mb-6 text-white">
-                                    <div class="p-2.5 bg-blue-500/20 rounded-xl text-blue-400"><i data-lucide="layers" class="w-6 h-6"></i></div>
-                                    <span data-i18n="form-service">Quel service ?</span>
-                                </label>
-                                <div class="flex flex-wrap gap-4 mt-4">
-                                    <button type="button" class="service-pill" onclick="selectFormService(this, 'Web')"><i data-lucide="monitor" class="w-4 h-4"></i> <span data-i18n="form-opt-web">Web Design</span></button>
-                                    <button type="button" class="service-pill" onclick="selectFormService(this, 'E-learning')"><i data-lucide="graduation-cap" class="w-4 h-4"></i> <span data-i18n="form-opt-learn">E-learning</span></button>
-                                </div>
-                                <input type="hidden" name="service" id="q-service">
-                            </div>
-                            
-                            <div class="form-step" id="step-5">
-                                <label class="flex items-center gap-3 text-2xl font-black mb-6 text-white">
-                                    <div class="p-2.5 bg-blue-500/20 rounded-xl text-blue-400"><i data-lucide="message-square" class="w-6 h-6"></i></div>
-                                    <span data-i18n="form-desc">Description</span>
-                                </label>
-                                <textarea name="message" id="q-desc" required placeholder="Détaillez votre projet..." data-i18n="form-ph-desc" class="form-input-modern h-40 resize-none"></textarea>
-                            </div>
-                            
-                            <div class="form-step" id="step-6">
-                                <label class="flex items-center gap-3 text-2xl font-black mb-6 text-white">
-                                    <div class="p-2.5 bg-blue-500/20 rounded-xl text-blue-400"><i data-lucide="smartphone" class="w-6 h-6"></i></div>
-                                    <span data-i18n="form-pref">Je souhaite être contacté par :</span>
-                                </label>
-                                <div class="flex gap-4 mt-4">
-                                    <button type="button" class="service-pill" onclick="selectContactPref(this, 'WhatsApp')"><i data-lucide="message-circle" class="w-4 h-4"></i> <span data-i18n="form-opt-wa">WhatsApp</span></button>
-                                    <button type="button" class="service-pill" onclick="selectContactPref(this, 'Email')"><i data-lucide="mail" class="w-4 h-4"></i> <span data-i18n="form-opt-email">Email</span></button>
-                                </div>
-                                <input type="hidden" name="pref" id="q-pref">
-                            </div>
-                        </div>
-
-                        <div id="form-nav" class="flex justify-between items-center pt-10 border-t border-white/5 mt-8">
-                            <button type="button" id="prev-btn" onclick="changeStep(-1)" class="opacity-0 pointer-events-none text-slate-400 font-bold uppercase text-[11px] tracking-widest hover:text-white transition-all flex items-center gap-2">
-                                <i data-lucide="arrow-left" class="w-4 h-4"></i> <span data-i18n="form-btn-prev">Retour</span>
-                            </button>
-                            
-                            <button type="button" id="next-btn" onclick="changeStep(1)" class="btn-premium bg-gradient-to-r from-blue-600 to-sky-500 text-white border-none px-10 shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 hover:-translate-y-1 transition-all">
-                                <span id="next-btn-text" data-i18n="form-btn-next">Suivant</span> <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                            </button>
-                        </div>
-                    </form>
-                </div>
-
-                <!-- Nouveau bouton vers le devis en ligne -->
-                <div class="mt-10 pt-10 border-t border-white/10 text-center reveal-up">
-                    <p class="text-slate-400 font-medium mb-6" data-i18n="form-direct-quote-title">Vous savez déjà ce que vous voulez ?</p>
-                    <a href="https://devis.jaad.studio" target="_blank" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-white/5 hover:bg-blue-600 border border-white/10 hover:border-blue-500 text-white rounded-full font-black uppercase text-[11px] tracking-widest transition-all hover:scale-105 shadow-2xl group">
-                        <span data-i18n="form-direct-quote-btn">Générer mon devis en ligne</span>
-                        <i data-lucide="external-link" class="w-4 h-4 group-hover:rotate-12 transition-transform"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-    </main>
-
-    <footer class="py-16 bg-white text-center border-t border-slate-100 relative z-20">
-        <a href="#top" class="text-3xl font-black text-blue-600 tracking-tighter anchor-link">JAAD<span class="text-slate-900">.</span></a>
-        <p class="text-slate-400 text-xs mt-6" data-i18n="footer-rights">© 2026 JAAD Studio.</p>
-    </footer>
-
-    <!-- ASSISTANT CONVERSATIONNEL JAAD STUDIO -->
-    <div id="ai-chat-modal" role="dialog" aria-label="Assistant JAAD Studio">
-        <div class="chat-header">
-            <div class="chat-header-left">
-                <span class="chat-brand-badge">J<span>.</span></span>
-                <div>
-                    <div class="chat-title">Assistant JAAD Studio</div>
-                    <div class="chat-status">
-                        <span class="chat-status-dot"></span>
-                        <span data-i18n="chat-status">En ligne · Répond à tout</span>
-                    </div>
-                </div>
-            </div>
-            <div class="chat-header-actions">
-                <button type="button" onclick="resetAiChat()" aria-label="Nouvelle discussion" title="Nouvelle discussion" class="chat-icon-btn">
-                    <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
-                </button>
-                <button type="button" onclick="toggleAiChat()" aria-label="Fermer le chat" title="Fermer" class="chat-icon-btn">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
-            </div>
-        </div>
-        <div id="chat-messages" class="chat-messages">
-            <div class="msg msg-ai" data-i18n="chat-welcome">Bonjour ! Je suis l'assistant de JAAD Studio. Posez-moi n'importe quelle question — sur nos sites, nos outils IA, nos tarifs ou même un sujet totalement libre.</div>
-            <div id="chat-quick-replies" class="chat-quick-wrap">
-                <button type="button" class="chat-quick-btn" onclick="sendQuickReply('Quels outils IA et applications internes créez-vous pour les entreprises ?')">Outils IA &amp; Apps internes</button>
-                <button type="button" class="chat-quick-btn" onclick="sendQuickReply('Combien coûte un site internet chez JAAD Studio ?')">Tarifs d'un site web</button>
-                <button type="button" class="chat-quick-btn" onclick="sendQuickReply('Pouvez-vous me montrer des exemples de vos réalisations ?')">Voir des réalisations</button>
-                <button type="button" class="chat-quick-btn" onclick="sendQuickReply('Explique-moi simplement comment l’IA peut faire gagner du temps à une entreprise')">Comment l’IA aide une PME ?</button>
-            </div>
-        </div>
-        <div class="chat-footer">
-            <input type="text" id="chat-input" class="chat-input-field" placeholder="Écrivez votre question..." onkeydown="if(event.key === 'Enter' && !event.shiftKey){ event.preventDefault(); sendChatMessage(); }">
-            <button type="button" onclick="sendChatMessage()" id="chat-send-btn" aria-label="Envoyer le message" title="Envoyer" class="chat-send-btn"><i data-lucide="send" class="w-4 h-4"></i></button>
-        </div>
+    <!-- Nuages de premier plan (glissent doucement devant JAAD) -->
+    <div id="clouds-front" class="hero-clouds hero-clouds--front" aria-hidden="true">
+      <div class="sky-cloud sc-4"></div>
+      <div class="sky-cloud sc-5"></div>
+      <div class="sky-cloud sc-6"></div>
     </div>
 
-    <script>
-        // CONFIGURATION API
-        const apiEndpoint = "/api/chat"; 
+    <div class="hero-spacer" aria-hidden="true"></div>
 
-        let currentLang = 'fr';
-        let currentStep = 1;
+    <div class="hero-inner">
+      <form class="hero-ai-form" onsubmit="submitHeroAiPrompt(event)">
+        <span class="live-dot" aria-hidden="true"></span>
+        <input
+          type="text"
+          id="hero-ai-input"
+          class="hero-ai-input"
+          placeholder="Posez une question à notre IA sur votre projet…"
+          data-i18n-ph="hero-ai-ph"
+          autocomplete="off"
+        />
+        <button type="submit" class="hero-ai-submit" aria-label="Envoyer à l'assistant IA">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </form>
 
-        function updateIcons() {
-            if (typeof window.lucide !== 'undefined' && window.lucide.createIcons) {
-                window.lucide.createIcons();
-            }
-        }
+      <div class="hero-ctas">
+        <a
+          href="https://devis.jaad.studio"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-dark"
+        >
+          <span data-i18n="hero-cta-quote">Estimer mon projet</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-glass" data-i18n="hero-cta-contact">Parlons-en</a>
+      </div>
+    </div>
+  </header>
 
-        const serviceDetails = {
-            web: {
-                fr: { title: "Digital Experience", tag: "Design & Performance", desc: "Nous concevons des voyages digitaux immersifs. JAAD Studio allie esthétique haut de gamme et performance SEO pour propulser votre marque.", points: ["Architecture SEO optimisée", "Interfaces 3D interactives", "Vitesse ultra-rapide", "Design Mobile-First Premium"], cta: "Web" },
-                en: { title: "Digital Experience", tag: "Design & Performance", desc: "We design immersive digital journeys. JAAD Studio combines premium aesthetics and SEO performance to boost your brand.", points: ["Optimized SEO Architecture", "Interactive 3D Interfaces", "Ultra-fast speed", "Premium Mobile-First Design"], cta: "Web" },
-                ar: { title: "التجربة الرقمية", tag: "تصميم وأداء", desc: "نصمم رحلات رقمية غامرة. يجمع استوديو جاد بين الجماليات الفاخرة وأداء تحسين محركات البحث لتعزيز علامتك التجارية.", points: ["بنية مُحسّنة لمحركات البحث", "واجهات 3D تفاعلية", "سرعة فائقة", "تصميم متوافق مع الهاتف المحمول"], cta: "Web" }
-            },
-            learning: {
-                fr: { title: "E-learning Interactif", tag: "Formation Digitale", desc: "Créez des expériences de formation engageantes et sur-mesure. JAAD Studio conçoit des plateformes e-learning modernes pour former et fidéliser vos équipes.", points: ["Plateformes sur-mesure", "Modules interactifs", "Suivi des apprenants", "Gamification avancée"], cta: "E-learning" },
-                en: { title: "Interactive E-learning", tag: "Digital Training", desc: "Create engaging, custom training experiences. JAAD Studio designs modern e-learning platforms to train and retain your teams.", points: ["Custom platforms", "Interactive modules", "Learner tracking", "Advanced gamification"], cta: "E-learning" },
-                ar: { title: "التعلم الإلكتروني التفاعلي", tag: "التدريب الرقمي", desc: "أنشئ تجارب تدريبية مخصصة وجذابة. يصمم استوديو جاد منصات تعليم إلكتروني حديثة لتدريب فرقك والاحتفاظ بها.", points: ["منصات مخصصة", "وحدات تفاعلية", "متابعة المتعلمين", "تلعيب متقدم"], cta: "E-learning" }
-            }
-        };
+  <main>
+    <!-- 01 · EXPERTISE -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="exp-eyebrow">01 · Expertise</span>
+          <h2 class="section-title" data-i18n="exp-title">
+            Quatre savoir-faire, une seule exigence.
+          </h2>
+          <p class="section-lead" data-i18n="exp-lead">
+            Chaque projet est conçu de zéro pour être rapide, clair et rentable dès sa mise en ligne.
+          </p>
+        </div>
 
-        const translations = {
-            fr: { 
-                "nav-expertise": "Expertise", "nav-methode": "Méthode", "nav-realisations": "Étude de cas", "nav-contact-btn": "Contact", "nav-close": "Fermer", "hero-btn": "Parlons-en.", "hero-btn-secondary": "Nos créations.", "hero-btn-quote": "Générer un devis", "hero-badge-new": "Nouveau", "exp-title-marquee": "On crée pour vous. E-learning. IA.", "showcase-tag": "Étude de cas", "showcase-title": "Robot IA sur-mesure.", "showcase-desc": "Voici l'exemple d'un agent conversationnel 3D interactif que nous avons créé pour une entreprise de technologie innovante. Il sert d'assistant virtuel intelligent.", "showcase-info": "Chaque projet est confidentiel. Contactez-nous pour découvrir nos autres réalisations privées (Web, Apps, 3D).", "showcase-cta": "Demander nos références", "form-name": "Votre nom ?", "form-email": "Votre email ?", "form-phone": "Votre numéro ?", "form-service": "Quel service ?", "form-desc": "Description", "form-btn-next": "Suivant", "form-btn-prev": "Retour", "form-btn-send": "Envoyer", "form-btn-back": "Retour au site", "chat-tooltip": "Posez vos questions !", "chat-status": "En ligne · Répond à tout", "chat-welcome": "Bonjour ! Je suis l'assistant de JAAD Studio. Posez-moi n'importe quelle question — sur nos sites, nos outils IA, nos tarifs ou même un sujet totalement libre.", "modal-btn-start": "Démarrer mon projet", "modal-btn-close": "Fermer", "form-ph-name": "Nom complet", "form-ph-email": "votre@email.com", "form-ph-phone": "06 00...", "form-ph-desc": "Détaillez votre projet...", "faq-tag": "06. FAQ", "faq-title": "Questions Fréquentes.", "faq-q1": "Pourquoi intégrer la 3D sur mon site internet ?", "faq-a1": "La 3D offre une expérience immersive qui capte l'attention, augmente le temps passé sur votre site et améliore considérablement vos taux de conversion. C'est un atout SEO majeur pour se démarquer.", "faq-q2": "Comment l'IA peut-elle optimiser mon entreprise ?", "faq-a2": "Nous développons des chatbots intelligents et automatisons vos processus. Cela permet d'offrir un support client 24/7 et d'accélérer votre croissance.", "faq-q3": "Quels sont les délais pour un projet web sur-mesure ?", "faq-a3": "Un site premium avec intégration 3D et SEO prend généralement entre 4 à 8 semaines, selon la complexité et les fonctionnalités requises.",
-                "form-pref": "Je souhaite être contacté par :", "form-opt-web": "Web Design", "form-opt-learn": "E-learning", "form-opt-wa": "WhatsApp", "form-opt-email": "Email",
-                "tag-web": "01. Web", "tag-learning": "02. Learning",
-                "serv-web-title": "Web Design Immersif", "serv-web-desc": "Sites immersifs et SEO performant.", "serv-cta-web": "Voir plus",
-                "serv-learn-title": "E-learning", "serv-learn-desc": "Plateformes de formation interactives.", "serv-cta-learn": "Apprendre",
-                "phase-1": "Phase 01", "phase-2": "Phase 02", "phase-3": "Phase 03", "phase-4": "Phase 04",
-                "method-1-title": "Stratégie", "method-1-desc": "Analyse de vos besoins et objectifs.",
-                "method-2-title": "Design", "method-2-desc": "Conception visuelle.",
-                "method-3-title": "Publication", "method-3-desc": "Mise en ligne et SEO technique.",
-                "method-4-title": "Maintenance", "method-4-desc": "Support continu et évolutions.",
-                "form-success-title": "Message envoyé !", "form-success-desc": "L'équipe JAAD Studio vous répondra très rapidement.", "footer-rights": "© 2026 JAAD Studio. Tous droits réservés.",
-                "form-direct-quote-title": "Vous savez déjà ce que vous voulez ?", "form-direct-quote-btn": "Générer mon devis en ligne", "chat-btn-quote": "Faire mon devis en 4 questions",
-                "portfolio-title": "Nos Réalisations.", "portfolio-desc": "Découvrez nos derniers projets web immersifs.",
-                "vid1-tag": "Web Immersif", "vid1-title": "Plateforme E-commerce 3D",
-                "vid2-tag": "E-learning", "vid2-title": "Nos présentations",
-                "vid3-tag": "Production Vidéo", "vid3-title": "Film Drone",
-                "portfolio-btn": "Discuter de votre projet"
-            },
-            en: { 
-                "nav-expertise": "Expertise", "nav-methode": "Method", "nav-realisations": "Case Study", "nav-contact-btn": "Contact", "nav-close": "Close", "hero-btn": "Let's talk.", "hero-btn-secondary": "Our works.", "hero-btn-quote": "Generate a quote", "hero-badge-new": "New", "exp-title-marquee": "We create for you. E-learning. AI.", "showcase-tag": "Case Study", "showcase-title": "Custom AI Robot.", "showcase-desc": "Here is an example of an interactive 3D virtual agent we created for an innovative tech company.", "showcase-info": "Each project is confidential. Contact us to discover our other private projects.", "showcase-cta": "Request our references", "form-name": "Your name?", "form-email": "Your email?", "form-phone": "Your phone?", "form-service": "Which service?", "form-desc": "Description", "form-btn-next": "Next", "form-btn-prev": "Back", "form-btn-send": "Send", "form-btn-back": "Back to site", "chat-tooltip": "Ask your questions !", "chat-status": "Online · Ask me anything", "chat-welcome": "Hello! I am the JAAD Studio assistant. Ask me anything — about our websites, AI tools, pricing, or any topic at all.", "modal-btn-start": "Start my project", "modal-btn-close": "Close", "form-ph-name": "Full name", "form-ph-email": "your@email.com", "form-ph-phone": "Phone number...", "form-ph-desc": "Describe your project...", "faq-tag": "06. FAQ", "faq-title": "Frequently Asked Questions.", "faq-q1": "Why integrate 3D on my website?", "faq-a1": "3D offers an immersive experience that captures attention, increases time spent on your site, and significantly improves conversion rates. It is a major SEO asset.", "faq-q2": "How can AI optimize my business?", "faq-a2": "We develop smart chatbots and automate your workflows. This provides 24/7 customer support, reduces costs, and accelerates growth.", "faq-q3": "What is the timeframe for a custom web project?", "faq-a3": "A premium website with 3D integration and SEO usually takes between 4 to 8 weeks, depending on complexity and required features.",
-                "form-pref": "I wish to be contacted via:", "form-opt-web": "Web Design", "form-opt-learn": "E-learning", "form-opt-wa": "WhatsApp", "form-opt-email": "Email",
-                "tag-web": "01. Web", "tag-learning": "02. Learning",
-                "serv-web-title": "Immersive Web Design", "serv-web-desc": "Immersive websites and high-performance SEO.", "serv-cta-web": "See more",
-                "serv-learn-title": "E-learning", "serv-learn-desc": "Interactive training platforms.", "serv-cta-learn": "Learn",
-                "phase-1": "Phase 01", "phase-2": "Phase 02", "phase-3": "Phase 03", "phase-4": "Phase 04",
-                "method-1-title": "Strategy", "method-1-desc": "Analysis of your needs and goals.",
-                "method-2-title": "Design", "method-2-desc": "Visual conception.",
-                "method-3-title": "Publication", "method-3-desc": "Launch and technical SEO.",
-                "method-4-title": "Maintenance", "method-4-desc": "Continuous support and updates.",
-                "form-success-title": "Message sent!", "form-success-desc": "The JAAD Studio team will reply very soon.", "footer-rights": "© 2026 JAAD Studio. All rights reserved.",
-                "form-direct-quote-title": "Already know what you want?", "form-direct-quote-btn": "Generate my quote online", "chat-btn-quote": "Get my quote in 4 questions",
-                "portfolio-title": "Our Works.", "portfolio-desc": "Discover our latest immersive web projects.",
-                "vid1-tag": "Immersive Web", "vid1-title": "3D E-commerce Platform",
-                "vid2-tag": "E-learning", "vid2-title": "Our presentations",
-                "vid3-tag": "Video Production", "vid3-title": "Drone Footage",
-                "portfolio-btn": "Discuss your project"
-            },
-            ar: {
-                "nav-expertise": "خبرة", "nav-methode": "طريقة", "nav-realisations": "دراسة حالة", "nav-contact-btn": "اتصال", "nav-close": "إغلاق", "hero-btn": "دعنا نتحدث.", "hero-btn-secondary": "أعمالنا.", "hero-btn-quote": "إنشاء عرض أسعار", "hero-badge-new": "جديد", "exp-title-marquee": "نبتكر من أجلك. تعليم إلكتروني. ذكاء اصطناعي.", "showcase-tag": "دراسة حالة", "showcase-title": "روبوت ذكاء اصطناعي مخصص.", "showcase-desc": "إليك مثال على وكيل افتراضي ثلاثي الأبعاد تفاعلي أنشأناه لشركة تكنولوجيا مبتكرة.", "showcase-info": "كل مشروع سري. اتصل بنا لاكتشاف مشاريعنا الخاصة الأخرى.", "showcase-cta": "اطلب مراجعنا", "form-name": "ما اسمك؟", "form-email": "بريدك الإلكتروني؟", "form-phone": "رقم هاتفك؟", "form-service": "أي خدمة؟", "form-desc": "وصف", "form-btn-next": "التالي", "form-btn-prev": "رجوع", "form-btn-send": "إرسال", "form-btn-back": "العودة للموقع", "chat-tooltip": "اطرح أسئلتك!", "chat-status": "متصل · اسألني أي شيء", "chat-welcome": "مرحباً! أنا مساعد JAAD Studio. اسألني أي سؤال — عن مواقعنا أو أدوات الذكاء الاصطناعي أو الأسعار أو أي موضوع آخر.", "modal-btn-start": "ابدأ مشروعي", "modal-btn-close": "إغلاق", "form-ph-name": "الاسم الكامل", "form-ph-email": "your@email.com", "form-ph-phone": "رقم الهاتف...", "form-ph-desc": "صف مشروعك...", "faq-tag": "06. الأسئلة الشائعة", "faq-title": "الأسئلة المتداولة.", "faq-q1": "لماذا أدمج 3D في موقعي؟", "faq-a1": "يوفر 3D تجربة غامرة تجذب الانتباه، وتزيد من الوقت المنقضي على موقعك، وتحسن معدلات التحويل بشكل كبير. إنه أصل رئيسي لتحسين محركات البحث.", "faq-q2": "كيف يمكن للذكاء الاصطناعي تحسين عملي؟", "faq-a2": "نطور روبوتات محادثة ذكية وندير أتمتة عملياتك. يوفر هذا دعمًا للعملاء على مدار الساعة طوال أيام الأسبوع ويسرع من نموك.", "faq-q3": "ما هو الإطار الزمني لمشروع ويب مخصص؟", "faq-a3": "يستغرق الموقع المتميز مع دمج 3D و SEO عادةً من 4 إلى 8 أسابيع، اعتمادًا على التعقيد والميزات المطلوبة.",
-                "form-pref": "أرغب في أن يتم الاتصال بي عبر :", "form-opt-web": "تصميم الويب", "form-opt-learn": "تعليم إلكتروني", "form-opt-wa": "واتساب", "form-opt-email": "البريد الإلكتروني",
-                "tag-web": "01. الويب", "tag-learning": "02. تعليم",
-                "serv-web-title": "تصميم ويب غامر", "serv-web-desc": "مواقع غامرة وتحسين محركات بحث عالي الأداء.", "serv-cta-web": "شاهد المزيد",
-                "serv-learn-title": "تعليم إلكتروني", "serv-learn-desc": "منصات تدريب تفاعلية.", "serv-cta-learn": "تعلم",
-                "phase-1": "المرحلة 01", "phase-2": "المرحلة 02", "phase-3": "المرحلة 03", "phase-4": "المرحلة 04",
-                "method-1-title": "استراتيجية", "method-1-desc": "تحليل احتياجاتك وأهدافك.",
-                "method-2-title": "تصميم", "method-2-desc": "تصميم مرئي.",
-                "method-3-title": "نشر", "method-3-desc": "إطلاق وتحسين محركات البحث الفني.",
-                "method-4-title": "صيانة", "method-4-desc": "دعم مستمر وتحديثات.",
-                "form-success-title": "تم إرسال الرسالة!", "form-success-desc": "سيرد عليك فريق استوديو جاد قريبًا جدًا.", "footer-rights": "© 2026 استوديو جاد. جميع الحقوق محفوظة.",
-                "form-direct-quote-title": "هل تعرف بالفعل ما تريد؟", "form-direct-quote-btn": "إنشاء عرض الأسعار الخاص بي عبر الإنترنت", "chat-btn-quote": "احصل على عرض أسعار في 4 أسئلة",
-                "portfolio-title": "أعمالنا.", "portfolio-desc": "اكتشف أحدث مشاريعنا الويب الغامرة.",
-                "vid1-tag": "ويب غامر", "vid1-title": "منصة تجارة إلكترونية 3D",
-                "vid2-tag": "تعليم إلكتروني", "vid2-title": "عروضنا",
-                "vid3-tag": "إنتاج فيديو", "vid3-title": "لقطات طائرة بدون طيار",
-                "portfolio-btn": "ناقش مشروعك"
-            }
-        };
+        <div class="bento">
+          <!-- 01 Web -->
+          <button type="button" class="service-card span-7 reveal" onclick="openServiceDetail('web')">
+            <div>
+              <div class="service-top">
+                <span class="service-num">01 · WEB</span>
+                <span class="service-price" data-i18n="srv-web-price">Dès 690 € TTC</span>
+              </div>
+              <h3 class="service-title" data-i18n="srv-web-title">Sites Web &amp; E-commerce</h3>
+              <p class="service-desc" data-i18n="srv-web-desc">
+                Vitrines haut de gamme, boutiques en ligne et plateformes rapides, optimisées pour Google et pensées pour convertir.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="service-more">
+                <span data-i18n="srv-more">Voir le détail</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </span>
+            </div>
+          </button>
 
-        // GEMINI LOGIC
-        async function fetchGeminiAPI(contents) {
-            try {
-                const response = await fetch(apiEndpoint, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ contents })
-                });
+          <!-- 02 Apps -->
+          <button type="button" class="service-card span-5 reveal" onclick="openServiceDetail('apps')">
+            <div>
+              <div class="service-top">
+                <span class="service-num">02 · APPS</span>
+                <span class="service-price" data-i18n="srv-apps-price">Dès 250 € TTC</span>
+              </div>
+              <h3 class="service-title" data-i18n="srv-apps-title">Applications Métier</h3>
+              <p class="service-desc" data-i18n="srv-apps-desc">
+                Apps mobiles et web sur-mesure pour piloter planning, devis, clients ou activité interne sans abonnement mensuel.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="service-more">
+                <span data-i18n="srv-more">Voir le détail</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              </span>
+            </div>
+          </button>
 
-                const data = await response.json();
-                if (!response.ok) throw new Error(data.error || "API Error");
+          <!-- 03 Solutions IA -->
+          <button type="button" class="service-card service-card--dark span-5 reveal" onclick="openServiceDetail('ai')">
+            <div>
+              <div class="service-top">
+                <span class="service-num">03 · IA</span>
+                <span class="service-price" data-i18n="srv-ai-price">Dès 490 € TTC</span>
+              </div>
+              <h3 class="service-title" data-i18n="srv-ai-title">Solutions IA</h3>
+              <p class="service-desc" data-i18n="srv-ai-desc">
+                Assistants clients 24h/24, rédaction SEO assistée et automatisation de devis, factures ou tâches répétitives.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="service-more">
+                <span data-i18n="srv-more">Voir le détail</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+              </span>
+            </div>
+          </button>
 
-                return data.text || "Désolé, je n'ai pas reçu de réponse exploitable.";
-            } catch (error) {
-                console.error(error);
-                return "Je rencontre un petit souci technique. Vous pouvez écrire directement à Jâd sur WhatsApp au 06 26 78 98 39 ! [BOUTON_WHATSAPP]";
-            }
-        }
+          <!-- 04 3D & Sur-mesure -->
+          <button type="button" class="service-card span-7 reveal" onclick="openServiceDetail('3d')">
+            <div>
+              <div class="service-top">
+                <span class="service-num">04 · IMMERSION</span>
+                <span class="service-price" data-i18n="srv-3d-price">Sur-mesure</span>
+              </div>
+              <h3 class="service-title" data-i18n="srv-3d-title">Expériences 3D &amp; Configurateurs</h3>
+              <p class="service-desc" data-i18n="srv-3d-desc">
+                Scènes WebGL fluides, configurateurs de produits et plateformes interactives qui distinguent immédiatement votre marque.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="service-more">
+                <span data-i18n="srv-more">Voir le détail</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+              </span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
 
-        let chatHistory = [];
-        let isChatSending = false;
-        let chatTurnCount = 0;
-        let lastQuoteBtnTurn = -99;
-        let lastWaBtnTurn = -99;
+    <!-- 02 · MÉTHODE -->
+    <section id="process" class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="proc-eyebrow">02 · Méthode</span>
+          <h2 class="section-title" data-i18n="proc-title">
+            Un cadre clair, du premier échange à la mise en ligne.
+          </h2>
+        </div>
 
-        function escapeHtml(str) {
-            return String(str)
-                .replace(/&/g, '&amp;')
-                .replace(/</g, '&lt;')
-                .replace(/>/g, '&gt;')
-                .replace(/"/g, '&quot;');
-        }
+        <div class="process-grid reveal">
+          <div class="process-step">
+            <span class="step-index">01</span>
+            <h3 class="step-title" data-i18n="step1-title">Cadrage</h3>
+            <p class="step-desc" data-i18n="step1-desc">
+              20 minutes pour cerner vos objectifs, choisir les bonnes fonctionnalités et fixer un tarif TTC clair.
+            </p>
+          </div>
+          <div class="process-step">
+            <span class="step-index">02</span>
+            <h3 class="step-title" data-i18n="step2-title">Design</h3>
+            <p class="step-desc" data-i18n="step2-desc">
+              Direction artistique épurée et validation de l’interface avant développement. Zéro surprise.
+            </p>
+          </div>
+          <div class="process-step">
+            <span class="step-index">03</span>
+            <h3 class="step-title" data-i18n="step3-title">Développement</h3>
+            <p class="step-desc" data-i18n="step3-desc">
+              Intégration sur-mesure, outils IA branchés et optimisation SEO / vitesse. Livraison en 4 à 18 jours.
+            </p>
+          </div>
+          <div class="process-step">
+            <span class="step-index">04</span>
+            <h3 class="step-title" data-i18n="step4-title">Propriété</h3>
+            <p class="step-desc" data-i18n="step4-desc">
+              Mise en ligne, prise en main rapide et remise complète. Vous restez propriétaire à 100 %.
+            </p>
+          </div>
+        </div>
 
-        function buildWhatsAppPrefillUrl() {
-            const recentUserMsgs = chatHistory
-                .filter(m => m.role === 'user')
-                .slice(-3)
-                .map(m => m.parts?.[0]?.text || '')
-                .filter(Boolean)
-                .join(' / ');
-            const text = recentUserMsgs
-                ? `Bonjour Jâd, je viens de discuter sur jaad.studio au sujet de : ${recentUserMsgs}`
-                : `Bonjour Jâd, je souhaite échanger sur un projet avec JAAD Studio.`;
-            return `https://wa.me/33626789839?text=${encodeURIComponent(text)}`;
-        }
+        <div class="trust-strip reveal">
+          <span class="trust-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-i18n="trust-1">Paiement en 2 fois (30 % / 70 %)</span>
+          </span>
+          <span class="trust-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-i18n="trust-2">100 % propriétaire du code</span>
+          </span>
+          <span class="trust-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-i18n="trust-3">Fiche Google Maps offerte avec tout site</span>
+          </span>
+        </div>
+      </div>
+    </section>
 
-        function renderAiMarkdown(rawText, userMsg = '') {
-            const explicitQuoteAsk = /\b(devis|simulat|chiffr|estim)\b/i.test(userMsg);
-            const explicitWaAsk = /\b(whatsapp|tel|téléphone|appel|contact|numéro|numero|j[âa]d|parler|rdv|rendez-vous)\b/i.test(userMsg);
+    <!-- 03 · FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-aside reveal">
+            <span class="section-eyebrow" data-i18n="faq-eyebrow">03 · FAQ</span>
+            <h2 class="section-title" data-i18n="faq-title">Questions essentielles.</h2>
+            <p class="section-lead" data-i18n="faq-lead">
+              Des réponses directes sur nos délais, l’IA et la propriété de vos outils.
+            </p>
+            <button type="button" class="faq-ai-btn" onclick="toggleAiChat()">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span data-i18n="faq-ai-cta">Autre question ? Demandez à l’IA</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </div>
 
-            const wantsQuoteBtn = rawText.includes('[BOUTON_DEVIS]');
-            const wantsWaBtn = rawText.includes('[BOUTON_WHATSAPP]');
-
-            const hasQuoteBtn = wantsQuoteBtn && ((chatTurnCount - lastQuoteBtnTurn >= 4) || explicitQuoteAsk);
-            const hasWaBtn = wantsWaBtn && ((chatTurnCount - lastWaBtnTurn >= 4) || explicitWaAsk);
-
-            if (hasQuoteBtn) lastQuoteBtnTurn = chatTurnCount;
-            if (hasWaBtn) lastWaBtnTurn = chatTurnCount;
-
-            const cleaned = rawText
-                .replace(/\[BOUTON_DEVIS\]/g, '')
-                .replace(/\[BOUTON_WHATSAPP\]/g, '')
-                .trim();
-
-            const lines = cleaned.split('\n');
-            let html = '';
-            let inList = false;
-
-            const formatInline = (line) => {
-                let s = escapeHtml(line);
-                s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-                s = s.replace(/\*([^*]+?)\*/g, '<em>$1</em>');
-                s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" class="chat-inline-link">$1</a>');
-                s = s.replace(/(^|[\s(])(https?:\/\/[^\s<]+)/g, (match, prefix, url) => {
-                    const cleanUrl = url.replace(/[.,);!?]+$/, '');
-                    const suffix = url.slice(cleanUrl.length);
-                    return `${prefix}<a href="${cleanUrl}" target="_blank" rel="noopener noreferrer" class="chat-inline-link">${cleanUrl.replace(/^https?:\/\//, '')}</a>${suffix}`;
-                });
-                return s;
-            };
-
-            for (const rawLine of lines) {
-                const trimmed = rawLine.trim();
-                if (/^[-•*]\s+/.test(trimmed)) {
-                    if (!inList) {
-                        html += '<ul>';
-                        inList = true;
-                    }
-                    html += `<li>${formatInline(trimmed.replace(/^[-•*]\s+/, ''))}</li>`;
-                } else {
-                    if (inList) {
-                        html += '</ul>';
-                        inList = false;
-                    }
-                    if (trimmed === '') {
-                        html += '<div style="height:6px;"></div>';
-                    } else {
-                        html += `<div>${formatInline(trimmed)}</div>`;
-                    }
-                }
-            }
-            if (inList) html += '</ul>';
-
-            if (hasQuoteBtn || hasWaBtn) {
-                html += '<div class="chat-actions-row">';
-                if (hasQuoteBtn) {
-                    const btnText = translations[currentLang]['chat-btn-quote'] || 'Faire mon devis en 4 questions';
-                    html += `<a href="https://devis.jaad.studio" target="_blank" rel="noopener noreferrer" class="chat-action-quote">${escapeHtml(btnText)} →</a>`;
-                }
-                if (hasWaBtn) {
-                    html += `<a href="${buildWhatsAppPrefillUrl()}" target="_blank" rel="noopener noreferrer" class="chat-action-wa">Continuer sur WhatsApp (06 26 78 98 39)</a>`;
-                }
-                html += '</div>';
-            }
-
-            return html;
-        }
-
-        function sendQuickReply(text) {
-            const input = document.getElementById('chat-input');
-            if (!input || isChatSending) return;
-            input.value = text;
-            sendChatMessage();
-        }
-
-        function resetAiChat() {
-            chatHistory = [];
-            chatTurnCount = 0;
-            lastQuoteBtnTurn = -99;
-            lastWaBtnTurn = -99;
-            const box = document.getElementById('chat-messages');
-            const welcomeText = translations[currentLang]['chat-welcome'] || "Bonjour ! Je suis l'assistant de JAAD Studio. Posez-moi n'importe quelle question.";
-            box.innerHTML = `
-                <div class="msg msg-ai">${escapeHtml(welcomeText)}</div>
-                <div id="chat-quick-replies" class="chat-quick-wrap">
-                    <button type="button" class="chat-quick-btn" onclick="sendQuickReply('Quels outils IA et applications internes créez-vous pour les entreprises ?')">Outils IA &amp; Apps internes</button>
-                    <button type="button" class="chat-quick-btn" onclick="sendQuickReply('Combien coûte un site internet chez JAAD Studio ?')">Tarifs d'un site web</button>
-                    <button type="button" class="chat-quick-btn" onclick="sendQuickReply('Pouvez-vous me montrer des exemples de vos réalisations ?')">Voir des réalisations</button>
-                    <button type="button" class="chat-quick-btn" onclick="sendQuickReply('Explique-moi simplement comment l’IA peut faire gagner du temps à une entreprise')">Comment l’IA aide une PME ?</button>
+          <div class="faq-stack reveal">
+            <div class="faq-item open">
+              <button type="button" class="faq-trigger" onclick="toggleFaq(this)">
+                <span class="faq-head">
+                  <span class="faq-num">01</span>
+                  <span class="faq-q" data-i18n="faq-q1">Quels sont vos délais réels de livraison ?</span>
+                </span>
+                <span class="faq-plus" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p class="faq-a" data-i18n="faq-a1">
+                    Entre 4 et 18 jours selon l’envergure : 4 à 6 jours pour un outil IA ou une mini-app métier, 7 à 12 jours pour un site vitrine complet, et jusqu’à 18 jours pour une boutique ou un projet avec 3D.
+                  </p>
                 </div>
-            `;
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" onclick="toggleFaq(this)">
+                <span class="faq-head">
+                  <span class="faq-num">02</span>
+                  <span class="faq-q" data-i18n="faq-q2">Comment l’IA peut-elle concrètement aider mon entreprise ?</span>
+                </span>
+                <span class="faq-plus" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p class="faq-a" data-i18n="faq-a2">
+                    Nous créons des outils utiles au quotidien : un assistant qui répond à vos prospects 24h/24 avec vos vrais tarifs, une app interne pour rédiger vos contenus SEO, ou l’automatisation de vos devis, factures et relances.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" onclick="toggleFaq(this)">
+                <span class="faq-head">
+                  <span class="faq-num">03</span>
+                  <span class="faq-q" data-i18n="faq-q3">Suis-je propriétaire de mon site et de mes outils ?</span>
+                </span>
+                <span class="faq-plus" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p class="faq-a" data-i18n="faq-a3">
+                    Oui, à 100 %. Pas de location bloquée sur 48 mois : votre nom de domaine, votre code et vos données vous appartiennent intégralement. La maintenance mensuelle reste totalement facultative.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" onclick="toggleFaq(this)">
+                <span class="faq-head">
+                  <span class="faq-num">04</span>
+                  <span class="faq-q" data-i18n="faq-q4">Travaillez-vous aussi sur la visibilité Google &amp; IA (SEO / GEO) ?</span>
+                </span>
+                <span class="faq-plus" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p class="faq-a" data-i18n="faq-a4">
+                    Oui. Chaque site inclut une base SEO technique propre et l’optimisation offerte de votre fiche Google Maps. Nous proposons aussi un suivi SEO Google et GEO pour être recommandé par ChatGPT, Gemini et Perplexity.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="section-eyebrow" style="color: #93c5fd;" data-i18n="contact-eyebrow">04 · Contact</span>
+            <h2 class="contact-title" data-i18n="contact-title">Parlons de votre projet.</h2>
+            <p class="contact-lead" data-i18n="contact-lead">
+              Expliquez votre besoin en quelques lignes. Réponse rapide sous 24h et premier échange gratuit de 20 minutes.
+            </p>
+
+            <div class="contact-direct">
+              <a href="https://wa.me/33626789839" target="_blank" rel="noopener noreferrer" class="contact-link">
+                <span class="contact-link-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <span>06 26 78 98 39 (WhatsApp &amp; Appel)</span>
+              </a>
+              <a href="mailto:hello@jaad.studio" class="contact-link">
+                <span class="contact-link-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <span>hello@jaad.studio</span>
+              </a>
+            </div>
+
+            <div class="quote-box">
+              <p data-i18n="quote-box-text">
+                Vous voulez une estimation immédiate en 4 questions ? Utilisez notre simulateur en ligne.
+              </p>
+              <div>
+                <a
+                  href="https://devis.jaad.studio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-light"
+                  style="padding: 0.72rem 1.25rem; font-size: 0.82rem;"
+                >
+                  <span data-i18n="quote-box-btn">Générer un devis en ligne</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card reveal">
+            <div id="form-success" class="form-success">
+              <div class="success-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <h3 style="font-size: 1.6rem; font-weight: 800; color: #fff; margin-bottom: 0.6rem;" data-i18n="form-success-title">
+                Message envoyé
+              </h3>
+              <p style="color: #94a3b8; font-size: 0.94rem; margin-bottom: 1.75rem;" data-i18n="form-success-desc">
+                Merci. Jâd vous répond très rapidement selon votre préférence.
+              </p>
+              <button type="button" class="btn btn-outline-light" onclick="resetContactForm()" data-i18n="form-success-reset">
+                Envoyer un autre message
+              </button>
+            </div>
+
+            <form id="contact-form" action="https://formspree.io/f/xjgeayjr" method="POST">
+              <div class="form-group">
+                <span class="form-label" data-i18n="form-service-label">Votre besoin</span>
+                <div class="pill-group" id="service-pills">
+                  <button type="button" class="choice-pill selected" data-value="Site Web" onclick="selectChoice('service', this)" data-i18n="opt-web">Site Web</button>
+                  <button type="button" class="choice-pill" data-value="Solution IA" onclick="selectChoice('service', this)" data-i18n="opt-ai">Solution IA</button>
+                  <button type="button" class="choice-pill" data-value="Application" onclick="selectChoice('service', this)" data-i18n="opt-app">Application</button>
+                  <button type="button" class="choice-pill" data-value="3D / Sur-mesure" onclick="selectChoice('service', this)" data-i18n="opt-3d">3D / Sur-mesure</button>
+                </div>
+                <input type="hidden" name="service" id="field-service" value="Site Web" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="field-name" data-i18n="form-name-label">Nom *</label>
+                  <input type="text" id="field-name" name="name" required placeholder="Votre nom" data-i18n-ph="form-name-ph" class="form-input" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="field-phone" data-i18n="form-phone-label">Téléphone *</label>
+                  <input type="tel" id="field-phone" name="phone" required placeholder="06 00 00 00 00" class="form-input" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="field-email" data-i18n="form-email-label">Email *</label>
+                <input type="email" id="field-email" name="email" required placeholder="vous@entreprise.fr" data-i18n-ph="form-email-ph" class="form-input" />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="field-message" data-i18n="form-msg-label">Votre projet *</label>
+                <textarea id="field-message" name="message" required placeholder="Décrivez brièvement votre activité et ce que vous souhaitez mettre en place..." data-i18n-ph="form-msg-ph" class="form-input"></textarea>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label" data-i18n="form-pref-label">Réponse souhaitée par</span>
+                <div class="pill-group" id="pref-pills">
+                  <button type="button" class="choice-pill selected" data-value="WhatsApp" onclick="selectChoice('pref', this)">WhatsApp</button>
+                  <button type="button" class="choice-pill" data-value="Email" onclick="selectChoice('pref', this)">Email</button>
+                </div>
+                <input type="hidden" name="pref" id="field-pref" value="WhatsApp" />
+              </div>
+
+              <div class="form-group">
+                <span class="form-label" data-i18n="form-slot-label">Créneau souhaité pour échanger (optionnel)</span>
+                <div class="pill-group" id="slot-pills">
+                  <button type="button" class="choice-pill" data-value="Matin (9h-12h)" onclick="toggleOptionalChoice('slot', this)" data-i18n="slot-morning">Matin (9h–12h)</button>
+                  <button type="button" class="choice-pill" data-value="Midi (12h-14h)" onclick="toggleOptionalChoice('slot', this)" data-i18n="slot-midday">Midi (12h–14h)</button>
+                  <button type="button" class="choice-pill" data-value="Après-midi (14h-18h)" onclick="toggleOptionalChoice('slot', this)" data-i18n="slot-afternoon">Après-midi (14h–18h)</button>
+                  <button type="button" class="choice-pill" data-value="Soir (18h-20h)" onclick="toggleOptionalChoice('slot', this)" data-i18n="slot-evening">Soir (18h–20h)</button>
+                </div>
+                <input type="hidden" name="availability" id="field-slot" value="" />
+              </div>
+
+              <button type="submit" id="contact-submit-btn" class="form-submit">
+                <span data-i18n="form-submit">Envoyer ma demande</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#top" class="brand">JAAD<span class="brand-dot">.</span></a>
+      <div class="footer-links">
+        <a href="https://devis.jaad.studio" target="_blank" rel="noopener noreferrer" data-i18n="footer-quote">Simulateur de devis</a>
+        <a href="https://instagram.com/jaad_studio" target="_blank" rel="noopener noreferrer">@jaad_studio</a>
+        <button type="button" class="footer-legal-btn" onclick="openLegalModal()" data-i18n="footer-legal">Mentions légales</button>
+      </div>
+      <p style="font-size: 0.78rem; color: var(--ink-subtle);" data-i18n="footer-rights">© 2026 JAAD Studio · Romans-sur-Isère</p>
+    </div>
+  </footer>
+
+  <!-- SERVICE DETAIL MODAL -->
+  <div id="service-modal" class="modal-backdrop" onclick="closeBackdropModal(event, 'service-modal')">
+    <div class="modal-sheet" onclick="event.stopPropagation()">
+      <button type="button" class="modal-close" onclick="closeModal('service-modal')" aria-label="Fermer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div id="service-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- LEGAL MODAL -->
+  <div id="legal-modal" class="modal-backdrop" onclick="closeBackdropModal(event, 'legal-modal')">
+    <div class="modal-sheet" onclick="event.stopPropagation()">
+      <button type="button" class="modal-close" onclick="closeModal('legal-modal')" aria-label="Fermer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <span class="section-eyebrow" data-i18n="footer-legal">Mentions légales</span>
+      <h3 style="font-size: 1.65rem; font-weight: 800; margin-bottom: 1.25rem;">JAAD Studio</h3>
+      <div style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.7; display: flex; flex-direction: column; gap: 0.9rem;">
+        <p><strong style="color: var(--ink);">Éditeur :</strong> Jâd Zorgui — JAAD Studio, Romans-sur-Isère (26100), France.</p>
+        <p><strong style="color: var(--ink);">Contact :</strong> hello@jaad.studio · 06 26 78 98 39.</p>
+        <p><strong style="color: var(--ink);">Hébergement :</strong> Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis.</p>
+        <p><strong style="color: var(--ink);">Données personnelles :</strong> Les informations envoyées via le formulaire de contact servent uniquement à répondre à votre demande et ne sont jamais revendues à des tiers.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING ASSISTANT DOCK -->
+  <div id="floating-chat-dock">
+    <button type="button" class="chat-fab" onclick="toggleAiChat()" aria-label="Ouvrir l'assistant IA JAAD Studio">
+      <span class="live-dot"></span>
+      <span data-i18n="fab-chat">Assistant IA</span>
+    </button>
+    <a
+      href="https://wa.me/33626789839"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="wa-fab"
+      aria-label="WhatsApp JAAD Studio"
+      title="WhatsApp"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+  </div>
+
+  <!-- GEMINI AI ASSISTANT DRAWER -->
+  <div id="ai-chat-modal" role="dialog" aria-label="Assistant JAAD Studio">
+    <div class="chat-header">
+      <div class="chat-header-left">
+        <span class="chat-brand-badge">J<span>.</span></span>
+        <div>
+          <div class="chat-title">Assistant JAAD Studio</div>
+          <div class="chat-status">
+            <span class="chat-status-dot"></span>
+            <span data-i18n="chat-status">En ligne · Répond à tout</span>
+          </div>
+        </div>
+      </div>
+      <div class="chat-header-actions">
+        <button type="button" onclick="resetAiChat()" aria-label="Nouvelle discussion" title="Réinitialiser" class="chat-icon-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        </button>
+        <button type="button" onclick="toggleAiChat()" aria-label="Fermer" title="Fermer" class="chat-icon-btn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="chat-messages" class="chat-messages"></div>
+
+    <div id="chat-transfer-bar" class="chat-transfer-bar">
+      <button type="button" class="chat-transfer-btn" onclick="transferChatToContact()">
+        <span data-i18n="chat-transfer">Pré-remplir ma demande avec cette discussion</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+
+    <div class="chat-footer">
+      <input
+        type="text"
+        id="chat-input"
+        class="chat-input-field"
+        placeholder="Écrivez votre question..."
+        data-i18n-ph="chat-ph"
+        onkeydown="if(event.key === 'Enter' && !event.shiftKey){ event.preventDefault(); sendChatMessage(); }"
+      />
+      <button type="button" onclick="sendChatMessage()" id="chat-send-btn" aria-label="Envoyer" class="chat-send-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const apiEndpoint = '/api/chat';
+    let currentLang = 'fr';
+
+    const translations = {
+      fr: {
+        'nav-expertise': 'Expertise',
+        'nav-method': 'Méthode',
+        'nav-faq': 'FAQ',
+        'nav-contact': 'Contact',
+        'nav-quote': 'Devis',
+        'hero-pill': 'Studio Web & IA · France',
+        'hero-title': 'Des sites web & outils IA qui travaillent pour vous.',
+        'hero-subtitle': 'Sur-mesure. Livrés en 4 à 18 jours. 100 % propriétaires, sans abonnement caché.',
+        'hero-cta-quote': 'Estimer mon projet',
+        'hero-cta-contact': 'Parlons-en',
+        'hero-ai-ph': 'Posez une question à notre IA sur votre projet…',
+        'hero-meta-left': 'Sites Web · Applications · Solutions IA',
+        'hero-scroll': 'Découvrir',
+        'hero-meta-right': '4–18 jours · 100 % propriétaire',
+        'exp-eyebrow': '01 · Expertise',
+        'exp-title': 'Quatre savoir-faire, une seule exigence.',
+        'exp-lead': 'Chaque projet est conçu de zéro pour être rapide, clair et rentable dès sa mise en ligne.',
+        'srv-web-price': 'Dès 690 € TTC',
+        'srv-web-title': 'Sites Web & E-commerce',
+        'srv-web-desc': 'Vitrines haut de gamme, boutiques en ligne et plateformes rapides, optimisées pour Google et pensées pour convertir.',
+        'srv-apps-price': 'Dès 250 € TTC',
+        'srv-apps-title': 'Applications Métier',
+        'srv-apps-desc': 'Apps mobiles et web sur-mesure pour piloter planning, devis, clients ou activité interne sans abonnement mensuel.',
+        'srv-ai-price': 'Dès 490 € TTC',
+        'srv-ai-title': 'Solutions IA',
+        'srv-ai-desc': 'Assistants clients 24h/24, rédaction SEO assistée et automatisation de devis, factures ou tâches répétitives.',
+        'srv-3d-price': 'Sur-mesure',
+        'srv-3d-title': 'Expériences 3D & Configurateurs',
+        'srv-3d-desc': 'Scènes WebGL fluides, configurateurs de produits et plateformes interactives qui distinguent immédiatement votre marque.',
+        'srv-more': 'Voir le détail',
+        'proc-eyebrow': '02 · Méthode',
+        'proc-title': 'Un cadre clair, du premier échange à la mise en ligne.',
+        'step1-title': 'Cadrage',
+        'step1-desc': '20 minutes pour cerner vos objectifs, choisir les bonnes fonctionnalités et fixer un tarif TTC clair.',
+        'step2-title': 'Design',
+        'step2-desc': 'Direction artistique épurée et validation de l’interface avant développement. Zéro surprise.',
+        'step3-title': 'Développement',
+        'step3-desc': 'Intégration sur-mesure, outils IA branchés et optimisation SEO / vitesse. Livraison en 4 à 18 jours.',
+        'step4-title': 'Propriété',
+        'step4-desc': 'Mise en ligne, prise en main rapide et remise complète. Vous restez propriétaire à 100 %.',
+        'trust-1': 'Paiement en 2 fois (30 % / 70 %)',
+        'trust-2': '100 % propriétaire du code',
+        'trust-3': 'Fiche Google Maps offerte avec tout site',
+        'faq-eyebrow': '03 · FAQ',
+        'faq-title': 'Questions essentielles.',
+        'faq-lead': 'Des réponses directes sur nos délais, l’IA et la propriété de vos outils.',
+        'faq-ai-cta': 'Autre question ? Demandez à l’IA',
+        'faq-q1': 'Quels sont vos délais réels de livraison ?',
+        'faq-a1': 'Entre 4 et 18 jours selon l’envergure : 4 à 6 jours pour un outil IA ou une mini-app métier, 7 à 12 jours pour un site vitrine complet, et jusqu’à 18 jours pour une boutique ou un projet avec 3D.',
+        'faq-q2': 'Comment l’IA peut-elle concrètement aider mon entreprise ?',
+        'faq-a2': 'Nous créons des outils utiles au quotidien : un assistant qui répond à vos prospects 24h/24 avec vos vrais tarifs, une app interne pour rédiger vos contenus SEO, ou l’automatisation de vos devis, factures et relances.',
+        'faq-q3': 'Suis-je propriétaire de mon site et de mes outils ?',
+        'faq-a3': 'Oui, à 100 %. Pas de location bloquée sur 48 mois : votre nom de domaine, votre code et vos données vous appartiennent intégralement. La maintenance mensuelle reste totalement facultative.',
+        'faq-q4': 'Travaillez-vous aussi sur la visibilité Google & IA (SEO / GEO) ?',
+        'faq-a4': 'Oui. Chaque site inclut une base SEO technique propre et l’optimisation offerte de votre fiche Google Maps. Nous proposons aussi un suivi SEO Google et GEO pour être recommandé par ChatGPT, Gemini et Perplexity.',
+        'contact-eyebrow': '04 · Contact',
+        'contact-title': 'Parlons de votre projet.',
+        'contact-lead': 'Expliquez votre besoin en quelques lignes. Réponse rapide sous 24h et premier échange gratuit de 20 minutes.',
+        'quote-box-text': 'Vous voulez une estimation immédiate en 4 questions ? Utilisez notre simulateur en ligne.',
+        'quote-box-btn': 'Générer un devis en ligne',
+        'form-service-label': 'Votre besoin',
+        'opt-web': 'Site Web',
+        'opt-ai': 'Solution IA',
+        'opt-app': 'Application',
+        'opt-3d': '3D / Sur-mesure',
+        'form-name-label': 'Nom *',
+        'form-name-ph': 'Votre nom',
+        'form-phone-label': 'Téléphone *',
+        'form-email-label': 'Email *',
+        'form-email-ph': 'vous@entreprise.fr',
+        'form-msg-label': 'Votre projet *',
+        'form-msg-ph': 'Décrivez brièvement votre activité et ce que vous souhaitez mettre en place...',
+        'form-pref-label': 'Réponse souhaitée par',
+        'form-slot-label': 'Créneau souhaité pour échanger (optionnel)',
+        'slot-morning': 'Matin (9h–12h)',
+        'slot-midday': 'Midi (12h–14h)',
+        'slot-afternoon': 'Après-midi (14h–18h)',
+        'slot-evening': 'Soir (18h–20h)',
+        'form-submit': 'Envoyer ma demande',
+        'form-success-title': 'Message envoyé',
+        'form-success-desc': 'Merci. Jâd vous répond très rapidement selon votre préférence.',
+        'form-success-reset': 'Envoyer un autre message',
+        'footer-quote': 'Simulateur de devis',
+        'footer-legal': 'Mentions légales',
+        'footer-rights': '© 2026 JAAD Studio · Romans-sur-Isère',
+        'fab-chat': 'Assistant IA',
+        'chat-status': 'En ligne · Répond à tout',
+        'chat-ph': 'Écrivez votre question...',
+        'chat-welcome': 'Bonjour ! Je suis l’assistant de JAAD Studio. Posez-moi n’importe quelle question sur nos sites web, nos outils IA, nos tarifs ou votre projet.',
+        'chat-transfer': 'Pré-remplir ma demande avec cette discussion',
+        'chat-btn-quote': 'Estimer mon projet en 4 questions',
+        'chat-btn-wa': 'Continuer sur WhatsApp (06 26 78 98 39)',
+        'modal-start': 'Démarrer ce projet',
+        'modal-quote': 'Estimer le tarif'
+      },
+      en: {
+        'nav-expertise': 'Expertise',
+        'nav-method': 'Method',
+        'nav-faq': 'FAQ',
+        'nav-contact': 'Contact',
+        'nav-quote': 'Quote',
+        'hero-pill': 'Web & AI Studio · France',
+        'hero-title': 'Websites & AI tools built to work for you.',
+        'hero-subtitle': 'Tailor-made. Delivered in 4 to 18 days. 100% yours, with zero hidden subscriptions.',
+        'hero-cta-quote': 'Estimate my project',
+        'hero-cta-contact': 'Let’s talk',
+        'hero-ai-ph': 'Ask our AI about your project…',
+        'hero-meta-left': 'Websites · Business Apps · AI Solutions',
+        'hero-scroll': 'Explore',
+        'hero-meta-right': '4–18 days · 100% ownership',
+        'exp-eyebrow': '01 · Expertise',
+        'exp-title': 'Four disciplines, one standard.',
+        'exp-lead': 'Every project is crafted from scratch to be fast, clear, and profitable from day one.',
+        'srv-web-price': 'From €690 incl. VAT',
+        'srv-web-title': 'Websites & E-commerce',
+        'srv-web-desc': 'Refined showcase websites, online stores, and fast platforms built for Google visibility and conversion.',
+        'srv-apps-price': 'From €250 incl. VAT',
+        'srv-apps-title': 'Business Apps',
+        'srv-apps-desc': 'Custom mobile & web apps to run scheduling, quotes, clients, or internal workflows without monthly SaaS lock-in.',
+        'srv-ai-price': 'From €490 incl. VAT',
+        'srv-ai-title': 'AI Solutions',
+        'srv-ai-desc': '24/7 customer assistants trained on your pricing, AI SEO publishing tools, and automated quoting & admin.',
+        'srv-3d-price': 'Custom',
+        'srv-3d-title': '3D Experiences & Configurators',
+        'srv-3d-desc': 'Smooth WebGL scenes, interactive product configurators, and digital platforms that set your brand apart.',
+        'srv-more': 'View details',
+        'proc-eyebrow': '02 · Method',
+        'proc-title': 'A clear process, from first call to launch.',
+        'step1-title': 'Scope',
+        'step1-desc': 'A 20-minute call to align on your goals, pick the right features, and lock in a transparent fixed price.',
+        'step2-title': 'Design',
+        'step2-desc': 'Clean visual direction and interface validation before engineering starts. Zero guesswork.',
+        'step3-title': 'Build',
+        'step3-desc': 'Custom engineering, AI integrations, and technical SEO & speed tuning. Delivered in 4 to 18 days.',
+        'step4-title': 'Ownership',
+        'step4-desc': 'Launch, smooth onboarding, and full handover. You own 100% of your code and data.',
+        'trust-1': '2-step payment (30% / 70%)',
+        'trust-2': '100% code ownership',
+        'trust-3': 'Google Business profile included with every website',
+        'faq-eyebrow': '03 · FAQ',
+        'faq-title': 'Key questions.',
+        'faq-lead': 'Clear answers on timelines, AI solutions, and full ownership.',
+        'faq-ai-cta': 'Another question? Ask our AI',
+        'faq-q1': 'What are your real delivery timelines?',
+        'faq-a1': 'Between 4 and 18 days depending on scope: 4–6 days for an AI tool or internal app, 7–12 days for a full website, and up to 18 days for e-commerce or 3D experiences.',
+        'faq-q2': 'How can AI concretely help my business?',
+        'faq-a2': 'We build practical daily tools: a 24/7 assistant trained on your real offers, internal SEO content apps, or automated PDF quotes, invoicing, and follow-ups.',
+        'faq-q3': 'Do I fully own my website and tools?',
+        'faq-a3': 'Yes, 100%. No 48-month leasing contracts: your domain, source code, and data belong entirely to you. Monthly support is completely optional.',
+        'faq-q4': 'Do you also handle Google & AI search visibility (SEO / GEO)?',
+        'faq-a4': 'Yes. Every website ships with clean technical SEO and a complimentary Google Maps optimization, with optional ongoing SEO and AI search (GEO) tracking.',
+        'contact-eyebrow': '04 · Contact',
+        'contact-title': 'Let’s discuss your project.',
+        'contact-lead': 'Share a few lines about your goals. Fast reply within 24 hours and a free 20-minute intro call.',
+        'quote-box-text': 'Want an instant price estimate in 4 questions? Use our online simulator.',
+        'quote-box-btn': 'Generate an online quote',
+        'form-service-label': 'What do you need?',
+        'opt-web': 'Website',
+        'opt-ai': 'AI Solution',
+        'opt-app': 'Business App',
+        'opt-3d': '3D / Custom',
+        'form-name-label': 'Name *',
+        'form-name-ph': 'Your name',
+        'form-phone-label': 'Phone *',
+        'form-email-label': 'Email *',
+        'form-email-ph': 'you@company.com',
+        'form-msg-label': 'Your project *',
+        'form-msg-ph': 'Briefly describe your business and what you want to build...',
+        'form-pref-label': 'Preferred reply channel',
+        'form-slot-label': 'Preferred call window (optional)',
+        'slot-morning': 'Morning (9am–12pm)',
+        'slot-midday': 'Midday (12pm–2pm)',
+        'slot-afternoon': 'Afternoon (2pm–6pm)',
+        'slot-evening': 'Evening (6pm–8pm)',
+        'form-submit': 'Send inquiry',
+        'form-success-title': 'Message sent',
+        'form-success-desc': 'Thank you. Jâd will reply shortly via your preferred channel.',
+        'form-success-reset': 'Send another message',
+        'footer-quote': 'Quote simulator',
+        'footer-legal': 'Legal notice',
+        'footer-rights': '© 2026 JAAD Studio · France',
+        'fab-chat': 'AI Assistant',
+        'chat-status': 'Online · Ask anything',
+        'chat-ph': 'Ask your question...',
+        'chat-welcome': 'Hello! I am the JAAD Studio assistant. Ask me anything about our websites, AI tools, pricing, or your project.',
+        'chat-transfer': 'Pre-fill my inquiry with this chat',
+        'chat-btn-quote': 'Estimate my project in 4 questions',
+        'chat-btn-wa': 'Continue on WhatsApp (+33 6 26 78 98 39)',
+        'modal-start': 'Start this project',
+        'modal-quote': 'Estimate pricing'
+      }
+    };
+
+    const serviceDetails = {
+      web: {
+        serviceValue: 'Site Web',
+        fr: {
+          tag: '01 · Sites Web & E-commerce',
+          title: 'Sites conçus pour convertir.',
+          meta: 'Dès 690 € TTC · Livraison 7 à 16 jours',
+          desc: 'Site essentiel, vitrine multi-pages ou boutique e-commerce. Une architecture rapide, un design épuré et une base SEO solide dès le premier jour.',
+          points: [
+            'Design sur-mesure mobile-first',
+            'Fiche Google Maps offerte (290 €)',
+            'SEO technique & vitesse optimale',
+            '100 % propriétaire sans location'
+          ]
+        },
+        en: {
+          tag: '01 · Websites & E-commerce',
+          title: 'Websites built to convert.',
+          meta: 'From €690 incl. VAT · 7 to 16 days',
+          desc: 'Essential landing page, multi-page website, or e-commerce store. Fast architecture, clean aesthetics, and technical SEO from day one.',
+          points: [
+            'Tailor-made mobile-first design',
+            'Google Business optimization included',
+            'Technical SEO & instant performance',
+            '100% ownership, no leasing'
+          ]
         }
-
-        async function sendChatMessage() {
-            const input = document.getElementById('chat-input');
-            const sendBtn = document.getElementById('chat-send-btn');
-            const box = document.getElementById('chat-messages');
-            const msg = input.value.trim();
-            if (!msg || isChatSending) return;
-
-            isChatSending = true;
-            if (sendBtn) sendBtn.disabled = true;
-
-            const quick = document.getElementById('chat-quick-replies');
-            if (quick) quick.remove();
-
-            box.insertAdjacentHTML('beforeend', `<div class="msg msg-user">${escapeHtml(msg)}</div>`);
-            input.value = '';
-            box.insertAdjacentHTML(
-                'beforeend',
-                `<div class="msg msg-ai" id="loading"><div class="typing-dots"><span></span><span></span><span></span></div></div>`
-            );
-            box.scrollTop = box.scrollHeight;
-
-            chatHistory.push({ role: 'user', parts: [{ text: msg }] });
-
-            const responseText = await fetchGeminiAPI(chatHistory);
-
-            const loadingEl = document.getElementById('loading');
-            if (loadingEl) loadingEl.remove();
-
-            chatTurnCount += 1;
-            chatHistory.push({ role: 'model', parts: [{ text: responseText.trim() }] });
-
-            box.insertAdjacentHTML('beforeend', `<div class="msg msg-ai">${renderAiMarkdown(responseText, msg)}</div>`);
-            requestAnimationFrame(() => {
-                box.scrollTop = box.scrollHeight;
-            });
-
-            isChatSending = false;
-            if (sendBtn) sendBtn.disabled = false;
-            input.focus();
+      },
+      apps: {
+        serviceValue: 'Application',
+        fr: {
+          tag: '02 · Applications Métier',
+          title: 'Votre outil interne, sur votre téléphone.',
+          meta: 'Dès 250 € TTC · Livraison 4 à 12 jours',
+          desc: 'Nous concevons des web-apps et apps mobiles rapides (planning, fichier clients, devis instantanés, suivi chantiers ou stock) adaptées à votre façon de travailler.',
+          points: [
+            'Expérience fluide mobile iOS & PC',
+            'Zéro abonnement logiciel mensuel',
+            'Adaptée à 100 % à votre métier',
+            'Évolutive selon votre croissance'
+          ]
+        },
+        en: {
+          tag: '02 · Business Apps',
+          title: 'Your internal tool, right on your phone.',
+          meta: 'From €250 incl. VAT · 4 to 12 days',
+          desc: 'Fast mobile & web apps (scheduling, CRM, instant quotes, job or inventory tracking) tailored strictly around your daily operations.',
+          points: [
+            'Smooth iOS mobile & desktop UX',
+            'Zero recurring SaaS fees',
+            'Built around your exact workflow',
+            'Scalable as your team grows'
+          ]
         }
-
-        // UI LOGIC
-        function toggleMenu() { document.getElementById('mobile-menu-overlay').classList.toggle('active'); }
-
-        function toggleAiChat() {
-            const modal = document.getElementById('ai-chat-modal');
-            const dock = document.getElementById('floating-chat-dock');
-            const tooltip = document.getElementById('ai-tooltip');
-            const isOpen = modal.classList.toggle('active');
-            if (dock) dock.classList.toggle('chat-open', isOpen);
-            if (tooltip) tooltip.style.display = 'none';
-            if (isOpen) {
-                setTimeout(() => {
-                    const input = document.getElementById('chat-input');
-                    if (input) input.focus();
-                }, 150);
-            }
+      },
+      ai: {
+        serviceValue: 'Solution IA',
+        fr: {
+          tag: '03 · Solutions IA',
+          title: 'L’IA pragmatique, intégrée à votre activité.',
+          meta: 'Dès 490 € TTC · Livraison 6 à 14 jours',
+          desc: 'Pas de gadgets : des assistants entraînés sur vos vrais tarifs, des apps internes de rédaction SEO et des automatisations qui vous font gagner des heures chaque semaine.',
+          points: [
+            'Assistant client 24h/24 (site & WhatsApp)',
+            'App interne de rédaction SEO / réseaux',
+            'Automatisation devis, factures & relances',
+            'Zéro crédit caché · Maîtrise totale'
+          ]
+        },
+        en: {
+          tag: '03 · AI Solutions',
+          title: 'Practical AI wired into your workflow.',
+          meta: 'From €490 incl. VAT · 6 to 14 days',
+          desc: 'No gimmicks: customer assistants trained on your real offers, internal SEO content apps, and automations that save hours every week.',
+          points: [
+            '24/7 customer assistant (Web & WhatsApp)',
+            'Internal AI SEO & content studio',
+            'Automated quotes, invoices & follow-ups',
+            'No hidden credit markups'
+          ]
         }
-
-        function switchLanguage(lang) {
-            currentLang = lang; document.documentElement.lang = lang;
-            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-            document.querySelectorAll('[data-i18n]').forEach(el => { 
-                const key = el.getAttribute('data-i18n'); 
-                if (translations[lang][key]) {
-                    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
-                        el.placeholder = translations[lang][key];
-                    } else {
-                        el.innerText = translations[lang][key];
-                    }
-                }
-            });
-            const nextTextSpan = document.getElementById('next-btn-text');
-            if (nextTextSpan) {
-                const isLastStep = currentStep === document.querySelectorAll('.form-step').length;
-                const nextKey = isLastStep ? "form-btn-send" : "form-btn-next";
-                nextTextSpan.innerText = translations[currentLang][nextKey];
-            }
+      },
+      '3d': {
+        serviceValue: '3D / Sur-mesure',
+        fr: {
+          tag: '04 · Expériences 3D & Configurateurs',
+          title: 'Marquez les esprits au premier regard.',
+          meta: 'Sur-mesure · Livraison 14 à 25 jours',
+          desc: 'Intégration WebGL fluide, configurateur de produit interactif, plateforme de formation e-learning ou portail client complet.',
+          points: [
+            'Scènes 3D WebGL légères & fluides',
+            'Simulateur / configurateur de prix',
+            'Plateformes E-learning & portails',
+            'Performance optimisée mobile & desktop'
+          ]
+        },
+        en: {
+          tag: '04 · 3D & Interactive Platforms',
+          title: 'Stand out at first glance.',
+          meta: 'Custom · 14 to 25 days',
+          desc: 'Lightweight WebGL scenes, interactive product configurators, custom e-learning platforms, or full client portals.',
+          points: [
+            'Smooth lightweight WebGL scenes',
+            'Interactive price configurators',
+            'E-learning & client portals',
+            'Tuned for mobile & desktop speed'
+          ]
         }
+      }
+    };
 
-        function toggleFaq(el) {
-            const item = el.closest('.faq-item');
-            const wasActive = item.classList.contains('active');
-            
-            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
-            if (!wasActive) item.classList.add('active');
-            
-            updateIcons();
-        }
+    const quickRepliesByLang = {
+      fr: [
+        { label: 'Solutions IA pour PME', text: 'Quels outils IA et applications internes créez-vous pour les entreprises ?' },
+        { label: 'Tarifs d’un site web', text: 'Combien coûte un site internet chez JAAD Studio ?' },
+        { label: 'Délais & fonctionnement', text: 'Quels sont vos délais et comment se passe le paiement ?' }
+      ],
+      en: [
+        { label: 'AI tools for businesses', text: 'What AI tools and internal apps do you build for businesses?' },
+        { label: 'Website pricing', text: 'How much does a custom website cost at JAAD Studio?' },
+        { label: 'Timeline & process', text: 'What are your delivery timelines and payment terms?' }
+      ]
+    };
 
-        function openServiceDetail(key) {
-            const data = serviceDetails[key][currentLang];
-            const btnStart = translations[currentLang]["modal-btn-start"];
-            const btnClose = translations[currentLang]["modal-btn-close"];
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
 
-            const content = `
-                <div class="reveal-up active">
-                    <span class="tag bg-blue-600 text-white border-none mb-8 px-5 py-2 inline-block">${data.tag}</span>
-                    <h2 class="text-4xl sm:text-5xl font-black text-slate-900 mb-8 tracking-tighter">${data.title}</h2>
-                    <p class="text-slate-500 text-lg sm:text-xl leading-relaxed mb-12 max-w-2xl">${data.desc}</p>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-16">
-                        ${data.points.map(p => `<div class="group flex items-center gap-4 p-5 bg-slate-50 rounded-3xl border border-slate-100 transition-all hover:bg-white hover:border-blue-200 hover:shadow-xl hover:shadow-blue-500/10"><div class="w-10 h-10 bg-blue-600 text-white rounded-2xl flex items-center justify-center shadow-lg shadow-blue-500/20 group-hover:scale-110 transition-transform"><i data-lucide="check" class="w-5 h-5"></i></div><span class="font-bold text-slate-700 text-sm tracking-tight">${p}</span></div>`).join('')}
-                    </div>
-                    <div class="flex flex-col sm:flex-row gap-5">
-                        <button onclick="contactForService('${data.cta}')" class="btn-premium btn-primary group px-10 py-5 justify-center">${btnStart} <i data-lucide="zap" class="w-5 h-5 fill-current group-hover:animate-pulse"></i></button>
-                        <button onclick="toggleServiceModal()" class="btn-premium btn-secondary px-10 py-5 justify-center hover:bg-slate-50">${btnClose}</button>
-                    </div>
-                </div>`;
-            document.getElementById('modal-body-content').innerHTML = content;
-            toggleServiceModal();
-            updateIcons();
-        }
+    function switchLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.getElementById('lang-fr').classList.toggle('active', lang === 'fr');
+      document.getElementById('lang-en').classList.toggle('active', lang === 'en');
 
-        function toggleServiceModal() { document.getElementById('service-modal').classList.toggle('active'); }
-        function closeServiceModal(e) { if(e.target.id === 'service-modal') toggleServiceModal(); }
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) el.textContent = translations[lang][key];
+      });
+      document.querySelectorAll('[data-i18n-ph]').forEach((el) => {
+        const key = el.getAttribute('data-i18n-ph');
+        if (translations[lang][key]) el.placeholder = translations[lang][key];
+      });
 
-        function contactForService(serviceName) {
-            toggleServiceModal();
-            setTimeout(() => {
-                const target = document.querySelector('#contact');
-                if (target) {
-                    window.scrollTo({ top: target.offsetTop - 80, behavior: 'smooth' });
-                    document.querySelectorAll('.service-pill').forEach(b => b.classList.remove('selected'));
-                    const pills = document.querySelectorAll('.service-pill');
-                    pills.forEach(p => {
-                        if (p.innerText.includes(serviceName) || p.getAttribute('onclick')?.includes(serviceName)) {
-                            p.classList.add('selected');
-                        }
-                    });
-                    document.getElementById('q-service').value = serviceName;
-                }
-            }, 300);
-        }
+      if (chatHistory.length === 0) {
+        renderInitialChat();
+      }
+    }
 
-        function changeStep(n) {
-            const steps = document.querySelectorAll('.form-step');
-            if (n > 0) {
-                const currentInputs = steps[currentStep-1].querySelectorAll('input[required], textarea[required]');
-                for (let input of currentInputs) {
-                    if (!input.value.trim()) {
-                        input.reportValidity();
-                        return;
-                    }
-                }
-            }
-            if (n > 0 && currentStep >= steps.length) { handleFormSubmit(); return; }
-            
-            steps[currentStep-1].classList.remove('active'); 
-            currentStep += n; 
-            steps[currentStep-1].classList.add('active');
-            
-            document.getElementById('form-progress-fill').style.width = (currentStep / steps.length) * 100 + "%";
-            document.getElementById('prev-btn').style.opacity = (currentStep === 1) ? "0" : "1";
-            document.getElementById('prev-btn').style.pointerEvents = (currentStep === 1) ? "none" : "auto";
-            
-            const nextTextSpan = document.getElementById('next-btn-text');
-            if (currentStep === steps.length) {
-                nextTextSpan.setAttribute('data-i18n', 'form-btn-send');
-                nextTextSpan.innerText = translations[currentLang]['form-btn-send'];
-            } else {
-                nextTextSpan.setAttribute('data-i18n', 'form-btn-next');
-                nextTextSpan.innerText = translations[currentLang]['form-btn-next'];
-            }
-        }
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const isOpen = menu.classList.toggle('open');
+      menu.setAttribute('aria-hidden', String(!isOpen));
+    }
 
-        function selectFormService(el, val) { 
-            document.querySelectorAll('#step-4 .service-pill').forEach(b => b.classList.remove('selected')); 
-            el.classList.add('selected'); document.getElementById('q-service').value = val; 
-        }
-        function selectContactPref(el, val) { 
-            document.querySelectorAll('#step-6 .service-pill').forEach(b => b.classList.remove('selected')); 
-            el.classList.add('selected'); document.getElementById('q-pref').value = val; 
-        }
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach((el) => el.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    }
 
-        async function handleFormSubmit() {
-            const form = document.getElementById('quest-form');
-            const btn = document.getElementById('next-btn');
-            btn.innerHTML = '<i data-lucide="loader-2" class="animate-spin w-4 h-4 mx-auto"></i>';
-            const response = await fetch(form.getAttribute('action'), { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
-            if (response.ok) { document.getElementById('form-wrapper').style.display = 'none'; document.getElementById('form-success').classList.remove('hidden'); updateIcons(); }
-            else { btn.innerText = "Erreur"; }
-        }
+    function openServiceDetail(key) {
+      const spec = serviceDetails[key];
+      if (!spec) return;
+      const data = spec[currentLang];
+      const t = translations[currentLang];
 
-        function revealOnScroll() { const obs = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); }); }); document.querySelectorAll('.reveal-up').forEach(el => obs.observe(el)); }
-        function resetForm() { location.reload(); }
-        
-        window.addEventListener('load', () => {
-            const fill = document.getElementById('loader-fill');
-            setTimeout(() => { if(fill) fill.style.width = '100%'; }, 50);
-            setTimeout(() => { 
-                document.getElementById('preloader').classList.add('preloader-active'); 
-                revealOnScroll(); 
-            }, 400);
-            updateIcons();
+      document.getElementById('service-modal-body').innerHTML = `
+        <span class="section-eyebrow">${escapeHtml(data.tag)}</span>
+        <h3 style="font-size: clamp(1.6rem, 3.2vw, 2.2rem); font-weight: 800; line-height: 1.1; margin-bottom: 0.5rem;">${escapeHtml(data.title)}</h3>
+        <p style="font-size: 0.84rem; font-weight: 600; color: var(--cobalt); margin-bottom: 1.1rem;">${escapeHtml(data.meta)}</p>
+        <p style="font-size: 0.98rem; color: var(--ink-muted); line-height: 1.65;">${escapeHtml(data.desc)}</p>
+        <div class="modal-points">
+          ${data.points
+            .map(
+              (p) => `
+            <div class="modal-point">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>${escapeHtml(p)}</span>
+            </div>`
+            )
+            .join('')}
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+          <button type="button" class="btn btn-dark" onclick="startFromService('${escapeHtml(spec.serviceValue)}')">${escapeHtml(t['modal-start'])}</button>
+          <a href="https://devis.jaad.studio" target="_blank" rel="noopener noreferrer" class="btn btn-glass" style="border-color: var(--hairline);">${escapeHtml(t['modal-quote'])}</a>
+        </div>
+      `;
+
+      document.getElementById('service-modal').classList.add('open');
+    }
+
+    function openLegalModal() {
+      document.getElementById('legal-modal').classList.add('open');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+
+    function closeBackdropModal(e, id) {
+      if (e.target.id === id) closeModal(id);
+    }
+
+    function startFromService(serviceVal) {
+      closeModal('service-modal');
+      const pills = document.querySelectorAll('#service-pills .choice-pill');
+      pills.forEach((p) => {
+        const match = p.getAttribute('data-value') === serviceVal;
+        p.classList.toggle('selected', match);
+      });
+      document.getElementById('field-service').value = serviceVal;
+      const target = document.getElementById('contact');
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function selectChoice(group, btn) {
+      const containerId = group === 'service' ? 'service-pills' : 'pref-pills';
+      const fieldId = group === 'service' ? 'field-service' : 'field-pref';
+      document.querySelectorAll(`#${containerId} .choice-pill`).forEach((b) => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      document.getElementById(fieldId).value = btn.getAttribute('data-value');
+    }
+
+    function toggleOptionalChoice(group, btn) {
+      const containerId = `${group}-pills`;
+      const fieldId = `field-${group}`;
+      const wasSelected = btn.classList.contains('selected');
+      document.querySelectorAll(`#${containerId} .choice-pill`).forEach((b) => b.classList.remove('selected'));
+      if (wasSelected) {
+        document.getElementById(fieldId).value = '';
+      } else {
+        btn.classList.add('selected');
+        document.getElementById(fieldId).value = btn.getAttribute('data-value');
+      }
+    }
+
+    document.getElementById('contact-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const form = e.currentTarget;
+      const btn = document.getElementById('contact-submit-btn');
+      const originalHtml = btn.innerHTML;
+      btn.disabled = true;
+      btn.textContent = currentLang === 'fr' ? 'Envoi en cours...' : 'Sending...';
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { Accept: 'application/json' }
         });
+        if (res.ok) {
+          form.style.display = 'none';
+          document.getElementById('form-success').classList.add('active');
+        } else {
+          btn.disabled = false;
+          btn.innerHTML = originalHtml;
+        }
+      } catch {
+        btn.disabled = false;
+        btn.innerHTML = originalHtml;
+      }
+    });
 
-        document.querySelectorAll('.anchor-link').forEach(anchor => { anchor.addEventListener('click', function (e) { const targetId = this.getAttribute('href'); if (targetId && targetId.startsWith('#')) { e.preventDefault(); const target = document.querySelector(targetId); if (target) { window.scrollTo({ top: target.offsetTop - 80, behavior: 'smooth' }); } } }); });
+    function resetContactForm() {
+      const form = document.getElementById('contact-form');
+      form.reset();
+      document.querySelectorAll('#slot-pills .choice-pill').forEach((b) => b.classList.remove('selected'));
+      document.getElementById('field-slot').value = '';
+      form.style.display = 'block';
+      document.getElementById('form-success').classList.remove('active');
+      const btn = document.getElementById('contact-submit-btn');
+      btn.disabled = false;
+      btn.innerHTML = `<span data-i18n="form-submit">${escapeHtml(translations[currentLang]['form-submit'])}</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>`;
+    }
 
-        // Dynamic Island Scroll Event 
-        window.addEventListener('scroll', () => {
-            const navbar = document.getElementById('navbar');
-            const scrollPercent = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
-            const scrollProgress = document.getElementById('scroll-progress');
-            if(scrollProgress) scrollProgress.style.width = scrollPercent + '%';
+    /* ======================================================================
+       GEMINI AI ASSISTANT (Connected to /api/chat + sessionStorage + Contact link)
+       ====================================================================== */
+    const CHAT_STORAGE_KEY = 'jaad_chat_history_v1';
+    let chatHistory = [];
+    let isChatSending = false;
+    let chatTurnCount = 0;
+    let lastQuoteBtnTurn = -99;
+    let lastWaBtnTurn = -99;
 
-            if (window.scrollY > 80 && navbar) {
-                navbar.classList.add('dynamic-island');
-            } else if (navbar) {
-                navbar.classList.remove('dynamic-island');
-            }
+    function updateChatTransferBar() {
+      const bar = document.getElementById('chat-transfer-bar');
+      if (!bar) return;
+      const hasUserMsg = chatHistory.some((m) => m.role === 'user');
+      bar.classList.toggle('visible', hasUserMsg);
+    }
+
+    function saveChatToSession() {
+      try {
+        sessionStorage.setItem(CHAT_STORAGE_KEY, JSON.stringify(chatHistory.slice(-20)));
+      } catch {}
+    }
+
+    function loadChatFromSession() {
+      try {
+        const raw = sessionStorage.getItem(CHAT_STORAGE_KEY);
+        if (!raw) return false;
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed) || parsed.length === 0) return false;
+        chatHistory = parsed;
+        chatTurnCount = chatHistory.filter((m) => m.role === 'model').length;
+        const box = document.getElementById('chat-messages');
+        const welcome = translations[currentLang]['chat-welcome'];
+        let html = `<div class="msg msg-ai">${escapeHtml(welcome)}</div>`;
+        let prevUserText = '';
+        for (const entry of chatHistory) {
+          const text = entry?.parts?.[0]?.text || '';
+          if (!text) continue;
+          if (entry.role === 'user') {
+            prevUserText = text;
+            html += `<div class="msg msg-user">${escapeHtml(text)}</div>`;
+          } else if (entry.role === 'model') {
+            html += `<div class="msg msg-ai">${renderAiMarkdown(text, prevUserText)}</div>`;
+          }
+        }
+        box.innerHTML = html;
+        updateChatTransferBar();
+        requestAnimationFrame(() => {
+          box.scrollTop = box.scrollHeight;
         });
-    </script>
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+    function transferChatToContact() {
+      const userMsgs = chatHistory
+        .filter((m) => m.role === 'user')
+        .map((m) => (m.parts?.[0]?.text || '').trim())
+        .filter(Boolean);
+      if (userMsgs.length === 0) return;
+
+      const joinedLower = userMsgs.join(' ').toLowerCase();
+      let detectedService = 'Site Web';
+      if (/\b(ia|ai|chatbot|assistant|automat|agent|gemini|gpt|rédaction|seo)\b/.test(joinedLower)) {
+        detectedService = 'Solution IA';
+      } else if (/\b(app|application|mobile|ios|interne|planning|logiciel|crm)\b/.test(joinedLower)) {
+        detectedService = 'Application';
+      } else if (/\b(3d|webgl|configurateur|e-learning|formation)\b/.test(joinedLower)) {
+        detectedService = '3D / Sur-mesure';
+      }
+
+      document.querySelectorAll('#service-pills .choice-pill').forEach((p) => {
+        p.classList.toggle('selected', p.getAttribute('data-value') === detectedService);
+      });
+      document.getElementById('field-service').value = detectedService;
+
+      const prefix =
+        currentLang === 'fr'
+          ? 'Suite à ma discussion avec l’assistant IA :\n'
+          : 'Following my chat with the AI assistant:\n';
+      const summary = userMsgs.slice(-4).map((m) => `- ${m}`).join('\n');
+      const msgField = document.getElementById('field-message');
+      if (msgField) msgField.value = `${prefix}${summary}`;
+
+      const modal = document.getElementById('ai-chat-modal');
+      if (modal.classList.contains('active')) toggleAiChat();
+
+      const contactSection = document.getElementById('contact');
+      if (contactSection) contactSection.scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => {
+        const nameField = document.getElementById('field-name');
+        if (nameField) nameField.focus();
+      }, 450);
+    }
+
+    function renderInitialChat() {
+      const box = document.getElementById('chat-messages');
+      const welcome = translations[currentLang]['chat-welcome'];
+      const replies = quickRepliesByLang[currentLang];
+      box.innerHTML = `
+        <div class="msg msg-ai">${escapeHtml(welcome)}</div>
+        <div id="chat-quick-replies" class="chat-quick-wrap">
+          ${replies
+            .map(
+              (r) =>
+                `<button type="button" class="chat-quick-btn" onclick="sendQuickReply('${escapeHtml(r.text).replace(/'/g, "\\'")}')">${escapeHtml(r.label)}</button>`
+            )
+            .join('')}
+        </div>
+      `;
+      updateChatTransferBar();
+    }
+
+    function toggleAiChat() {
+      const modal = document.getElementById('ai-chat-modal');
+      const dock = document.getElementById('floating-chat-dock');
+      const isOpen = modal.classList.toggle('active');
+      dock.classList.toggle('chat-open', isOpen);
+      if (isOpen) {
+        setTimeout(() => {
+          const input = document.getElementById('chat-input');
+          if (input) input.focus();
+        }, 160);
+      }
+    }
+
+    function resetAiChat() {
+      chatHistory = [];
+      chatTurnCount = 0;
+      lastQuoteBtnTurn = -99;
+      lastWaBtnTurn = -99;
+      try {
+        sessionStorage.removeItem(CHAT_STORAGE_KEY);
+      } catch {}
+      renderInitialChat();
+    }
+
+    function buildWhatsAppPrefillUrl() {
+      const recent = chatHistory
+        .filter((m) => m.role === 'user')
+        .slice(-3)
+        .map((m) => m.parts?.[0]?.text || '')
+        .filter(Boolean)
+        .join(' / ');
+      const text = recent
+        ? `Bonjour Jâd, je viens de discuter sur jaad.studio au sujet de : ${recent}`
+        : `Bonjour Jâd, je souhaite échanger sur un projet avec JAAD Studio.`;
+      return `https://wa.me/33626789839?text=${encodeURIComponent(text)}`;
+    }
+
+    function renderAiMarkdown(rawText, userMsg = '') {
+      const explicitQuoteAsk = /\b(devis|simulat|chiffr|estim|quote|price|pricing)\b/i.test(userMsg);
+      const explicitWaAsk = /\b(whatsapp|tel|téléphone|appel|contact|numéro|numero|j[âa]d|parler|rdv|call|phone)\b/i.test(userMsg);
+
+      const wantsQuoteBtn = rawText.includes('[BOUTON_DEVIS]');
+      const wantsWaBtn = rawText.includes('[BOUTON_WHATSAPP]');
+
+      const hasQuoteBtn = wantsQuoteBtn && (chatTurnCount - lastQuoteBtnTurn >= 4 || explicitQuoteAsk);
+      const hasWaBtn = wantsWaBtn && (chatTurnCount - lastWaBtnTurn >= 4 || explicitWaAsk);
+
+      if (hasQuoteBtn) lastQuoteBtnTurn = chatTurnCount;
+      if (hasWaBtn) lastWaBtnTurn = chatTurnCount;
+
+      const cleaned = rawText
+        .replace(/\[BOUTON_DEVIS\]/g, '')
+        .replace(/\[BOUTON_WHATSAPP\]/g, '')
+        .trim();
+
+      const formatInline = (line) => {
+        let s = escapeHtml(line);
+        s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+        s = s.replace(/\*([^*]+?)\*/g, '<em>$1</em>');
+        s = s.replace(
+          /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
+          '<a href="$2" target="_blank" rel="noopener noreferrer" class="chat-inline-link">$1</a>'
+        );
+        s = s.replace(/(^|[\s(])(https?:\/\/[^\s<]+)/g, (match, prefix, url) => {
+          const cleanUrl = url.replace(/[.,);!?]+$/, '');
+          const suffix = url.slice(cleanUrl.length);
+          return `${prefix}<a href="${cleanUrl}" target="_blank" rel="noopener noreferrer" class="chat-inline-link">${cleanUrl.replace(/^https?:\/\//, '')}</a>${suffix}`;
+        });
+        return s;
+      };
+
+      const lines = cleaned.split('\n');
+      let html = '';
+      let inList = false;
+
+      for (const rawLine of lines) {
+        const trimmed = rawLine.trim();
+        if (/^[-•*]\s+/.test(trimmed)) {
+          if (!inList) {
+            html += '<ul>';
+            inList = true;
+          }
+          html += `<li>${formatInline(trimmed.replace(/^[-•*]\s+/, ''))}</li>`;
+        } else {
+          if (inList) {
+            html += '</ul>';
+            inList = false;
+          }
+          if (trimmed === '') {
+            html += '<div style="height:6px;"></div>';
+          } else {
+            html += `<div>${formatInline(trimmed)}</div>`;
+          }
+        }
+      }
+      if (inList) html += '</ul>';
+
+      if (hasQuoteBtn || hasWaBtn) {
+        html += '<div class="chat-actions-row">';
+        if (hasQuoteBtn) {
+          html += `<a href="https://devis.jaad.studio" target="_blank" rel="noopener noreferrer" class="chat-action-quote">${escapeHtml(translations[currentLang]['chat-btn-quote'])} →</a>`;
+        }
+        if (hasWaBtn) {
+          html += `<a href="${buildWhatsAppPrefillUrl()}" target="_blank" rel="noopener noreferrer" class="chat-action-wa">${escapeHtml(translations[currentLang]['chat-btn-wa'])}</a>`;
+        }
+        html += '</div>';
+      }
+
+      return html;
+    }
+
+    async function fetchGeminiAPI(contents) {
+      try {
+        const response = await fetch(apiEndpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ contents })
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || 'API Error');
+        return data.text || "Désolé, je n'ai pas reçu de réponse exploitable.";
+      } catch {
+        return 'Petit souci technique momentané. Vous pouvez écrire directement à Jâd sur WhatsApp au 06 26 78 98 39 ! [BOUTON_WHATSAPP]';
+      }
+    }
+
+    function sendQuickReply(text) {
+      const input = document.getElementById('chat-input');
+      if (!input || isChatSending) return;
+      input.value = text;
+      sendChatMessage();
+    }
+
+    async function sendChatMessage() {
+      const input = document.getElementById('chat-input');
+      const sendBtn = document.getElementById('chat-send-btn');
+      const box = document.getElementById('chat-messages');
+      const msg = input.value.trim();
+      if (!msg || isChatSending) return;
+
+      isChatSending = true;
+      sendBtn.disabled = true;
+
+      const quick = document.getElementById('chat-quick-replies');
+      if (quick) quick.remove();
+
+      box.insertAdjacentHTML('beforeend', `<div class="msg msg-user">${escapeHtml(msg)}</div>`);
+      input.value = '';
+      box.insertAdjacentHTML(
+        'beforeend',
+        '<div class="msg msg-ai" id="chat-loading"><div class="typing-dots"><span></span><span></span><span></span></div></div>'
+      );
+      box.scrollTop = box.scrollHeight;
+
+      chatHistory.push({ role: 'user', parts: [{ text: msg }] });
+      saveChatToSession();
+      updateChatTransferBar();
+      const responseText = await fetchGeminiAPI(chatHistory);
+
+      const loadingEl = document.getElementById('chat-loading');
+      if (loadingEl) loadingEl.remove();
+
+      chatTurnCount += 1;
+      chatHistory.push({ role: 'model', parts: [{ text: responseText.trim() }] });
+      saveChatToSession();
+      box.insertAdjacentHTML('beforeend', `<div class="msg msg-ai">${renderAiMarkdown(responseText, msg)}</div>`);
+      requestAnimationFrame(() => {
+        box.scrollTop = box.scrollHeight;
+      });
+
+      isChatSending = false;
+      sendBtn.disabled = false;
+      input.focus();
+    }
+
+    /* Scroll reveal & navbar shrink */
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    window.addEventListener(
+      'scroll',
+      () => {
+        const navbar = document.getElementById('navbar');
+        const progress = document.getElementById('scroll-progress');
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        if (progress && scrollable > 0) {
+          progress.style.width = `${Math.min(100, (window.scrollY / scrollable) * 100)}%`;
+        }
+        if (navbar) {
+          navbar.classList.toggle('scrolled', window.scrollY > 60);
+        }
+      },
+      { passive: true }
+    );
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeModal('service-modal');
+        closeModal('legal-modal');
+        const chat = document.getElementById('ai-chat-modal');
+        if (chat.classList.contains('active')) toggleAiChat();
+      }
+    });
+
+    function submitHeroAiPrompt(e) {
+      e.preventDefault();
+      const heroInput = document.getElementById('hero-ai-input');
+      const text = heroInput ? heroInput.value.trim() : '';
+      const modal = document.getElementById('ai-chat-modal');
+      if (!modal.classList.contains('active')) {
+        toggleAiChat();
+      }
+      if (text) {
+        heroInput.value = '';
+        setTimeout(() => {
+          sendQuickReply(text);
+        }, 120);
+      }
+    }
+
+    if (!loadChatFromSession()) {
+      renderInitialChat();
+    }
+  </script>
 </body>
 </html>
