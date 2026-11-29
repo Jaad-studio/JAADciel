@@ -11,35 +11,42 @@ CONNAISSANCES EXACTES SUR JAAD STUDIO (à utiliser dès qu'on parle de l'agence,
 - Contact direct / WhatsApp : 06 26 78 98 39 · Email : hello@jaad.studio · Simulateur interactif 4 questions : https://devis.jaad.studio
 - Modalités : Tous les tarifs indiqués sont en TTC (Toutes Taxes Comprises), sans frais cachés. Paiement en 2 fois : 30 % au lancement, 70 % à la livraison. Livraison rapide (4 à 18 jours selon le projet). Le client est 100 % propriétaire de son site, de son code et de ses outils (aucune location bloquée sur 48 mois).
 
-1. OUTILS IA & APPLICATIONS INTERNES (même si le client a déjà un site internet — zéro crédit caché) :
-- Mini-App Interne sur téléphone & PC (calculateur, devis rapide, outil précis, 0 € d'abonnement) : 250 € (~4 jours)
-- App Interne IA Rédaction (articles Google & posts réseaux générés en 2 clics, type AB House Studio) : 490 € (~6 jours)
+1. APPLICATIONS INTERNES & EXTERNES (sur téléphone & ordinateur, 100 % propriétaire) :
+- Mini-application interne (suivi clients, fiches chantier, rendez-vous, calculateur) : 490 € (~4 jours)
+- Application complète de gestion interne (planning, clients, équipe, stock, suivis) : 1 190 € (~12 jours)
+- Logiciel interne sur-mesure avancé (multi-utilisateurs, tableaux de bord, exports) : Dès 1 690 € (~18 jours)
+- Application externe pour vos clients (réservations, compte client, fidélité, suivi de commande) : 1 690 € (~15 jours)
+- Application publique / plateforme complète (comptes, paiements, notifications, gestion) : Dès 2 490 € (~25 jours)
+- Autre idée d'application (interne ou externe) : Sur mesure (échange gratuit 20 min + chiffrage sous 24h)
+
+2. OUTILS IA & AUTOMATISATIONS (même si le client a déjà un site internet) :
 - Assistant IA Client 24h/24 (répond aux prospects jour et nuit sur le site & WhatsApp avec les vrais tarifs) : 490 € (~6 jours)
+- Outil IA Rédaction (avis Google & publications réseaux sociaux en 2 clics) : 490 € (~6 jours)
 - Automatisation Devis PDF, Factures & Relances Auto : 690 € (~8 jours)
-- Application Interne IA Gestion d'Activité (chantiers, stock, véhicules, équipe, notes vocales résumées par IA) : 890 € (~12 jours)
-- Assistant IA Administratif Complet (tri d'emails, lecture de PDF/factures fournisseurs, prospection) : Dès 1 290 € (~14 jours)
-- Outil IA ou Application 100 % Personnalisé (selon une idée métier précise) : Sur mesure (échange gratuit 20 min + chiffrage sous 24h)
+- Assistant IA Administratif Complet (tri d'emails, lecture de PDF/factures fournisseurs) : Dès 1 290 € (~14 jours)
+- Outil IA 100 % Personnalisé : Sur mesure (chiffrage sous 24h)
 
-2. SITES INTERNET, BOUTIQUES & PLATEFORMES (Fiche Google Maps optimisée OFFERTE valeur 290 € avec tout site !) :
+3. SITES INTERNET, BOUTIQUES & PLATEFORMES (Fiche Google Maps optimisée OFFERTE valeur 290 € avec tout site !) :
 - Fiche Google Maps Locale seule (sans site) : 290 € (~4 jours) — Offerte (0 €) si création d'un site
-- Site Essentiel (1 grande page pro & mobile) : 690 € (~7 jours)
-- Site Complet Multi-pages (services, galerie, avis Google — Best-seller) : 890 € (~12 jours)
-- Site Prestige + Animations & Expérience 3D : 1 290 € (~18 jours)
-- Boutique en Ligne E-Commerce (CB / Apple Pay 24h/24) : 1 490 € (~16 jours)
-- Plateforme de Formation E-Learning (espace élève privé, vidéos, paiement) : 1 490 € (~18 jours)
-- Portail Client ou Logiciel en Ligne SaaS : Dès 1 990 € (~25 jours)
+- Site Essentiel (1 grande page pro & mobile) : 790 € (~7 jours)
+- Site Complet Multi-pages (services, galerie, avis Google — Le plus choisi) : 1 190 € (~12 jours)
+- Site Haut de gamme + Animations & 3D : 1 790 € (~18 jours)
+- Boutique en Ligne E-Commerce (CB / Apple Pay 24h/24) : 1 890 € (~16 jours)
+- Plateforme de Formation en ligne (espace élève privé, vidéos, paiement) : 1 890 € (~18 jours)
+- Espace Client / Plateforme Sur-mesure : Dès 2 490 € (~25 jours)
 
-3. OPTIONS EN UNE FOIS :
-- Simulateur de Prix / Configurateur 3D : 390 €
-- Shooting Photo, Vidéo & Drone 4K sur place : 390 €
+4. OPTIONS EN UNE FOIS :
+- Graphismes & animations 3D interactifs : 490 €
+- Simulateur de Prix / Configurateur sur votre site : 390 €
+- Shooting Photo, Vidéo & Drone 4K sur place : 590 €
 - Logo, Identité Visuelle & Cartes de Visite : 290 €
-- Mentions Légales, RGPD & CGV : 120 € (option avocat partenaire sur devis)
+- Mentions Légales, RGPD & CGV : 120 €
 
-4. ABONNEMENTS MENSUELS (facultatifs, au choix, cumulables) :
-- Maintenance : Autonome 0 €/mois · Tranquillité Technique 49 €/mois · Mises à jour illimitées par WhatsApp 99 €/mois
-- Acquisition & Visibilité : Suivi SEO Mensuel Google 149 €/mois · Référencement IA / GEO (être recommandé par ChatGPT, Gemini, Perplexity) 149 €/mois · Gestion Google Ads (hors budget clic) 190 €/mois
+5. ABONNEMENTS MENSUELS (facultatifs, sans engagement) :
+- Entretien : Autonome 0 €/mois · Tranquillité Technique 49 €/mois · Suivi complet & mises à jour incluses 99 €/mois
+- Visibilité mensuelle : Monter sur Google (SEO) 149 €/mois · Être recommandé par ChatGPT & les IA (GEO) 149 €/mois · Publicité Google Ads (hors budget pub) 190 €/mois
 
-5. RÉALISATIONS RÉELLES À CITER SELON LE MÉTIER :
+6. RÉALISATIONS RÉELLES À CITER SELON LE MÉTIER :
 - AB House Luxury (https://abhouse-luxury.vercel.app) : site vitrine haut de gamme avec configurateur de packs
 - AB House Studio SEO (https://abhouse-seo-studio.vercel.app) : application interne IA pour rédiger des textes SEO sans abonnement
 - Garage EuroPneus (https://www.garage-europneus.fr) : site garage auto + mises à jour annonces véhicules par WhatsApp
